@@ -1,0 +1,253 @@
+2026-05-13 09:18:03,401 - INFO - Test mode enabled?: True
+2026-05-13 09:18:03,401 - INFO - Importing Mailgun api key from Keeper...
+2026-05-13 09:18:03,673 - INFO - Importing users and their device data from CSV file win_10_disable_lld_1.csv...
+2026-05-13 09:18:03,675 - INFO - User 'school_tech' is either a student or does not have an email address. Skipping user.
+2026-05-13 09:18:03,675 - INFO - User '980027538' is either a student or does not have an email address. Skipping user.
+2026-05-13 09:18:03,675 - INFO - User 'ECAguest' is either a student or does not have an email address. Skipping user.
+2026-05-13 09:18:03,675 - INFO - User '970098237' is either a student or does not have an email address. Skipping user.
+2026-05-13 09:18:03,675 - INFO - User 'school_tech' is either a student or does not have an email address. Skipping user.
+2026-05-13 09:18:03,675 - INFO - User '980027566' is either a student or does not have an email address. Skipping user.
+2026-05-13 09:18:03,675 - INFO - User '980007181' is either a student or does not have an email address. Skipping user.
+2026-05-13 09:18:03,675 - INFO - User '' is either a student or does not have an email address. Skipping user.
+2026-05-13 09:18:03,675 - INFO - User '' is either a student or does not have an email address. Skipping user.
+2026-05-13 09:18:03,675 - INFO - User '' is either a student or does not have an email address. Skipping user.
+2026-05-13 09:18:03,675 - INFO - User '' is either a student or does not have an email address. Skipping user.
+2026-05-13 09:18:03,675 - INFO - User '' is either a student or does not have an email address. Skipping user.
+2026-05-13 09:18:03,675 - INFO - Successfully imported 58 users.
+2026-05-13 09:18:03,675 - INFO - Imported user and device data is below:
+2026-05-13 09:18:03,675 - INFO - 
+2026-05-13 09:18:03,675 - INFO - User details: E227498, Franco, Rhonda N, Rhonda.Franco@aps.edu 
+2026-05-13 09:18:03,675 - INFO - Devices (1):
+2026-05-13 09:18:03,675 - INFO - Serial 5PSQF63, Asset Tag: 860978, Model: Latitude 5310
+2026-05-13 09:18:03,675 - INFO - 
+2026-05-13 09:18:03,675 - INFO - User details: e138827, Taylor Jaramillo, Frances M, jaramillo_fran@aps.edu 
+2026-05-13 09:18:03,675 - INFO - Devices (1):
+2026-05-13 09:18:03,675 - INFO - Serial 8NFWKY3, Asset Tag: 936363, Model: Latitude 5340
+2026-05-13 09:18:03,675 - INFO - 
+2026-05-13 09:18:03,675 - INFO - User details: e109815, Abdur Rahman, Salih N, rahman@aps.edu 
+2026-05-13 09:18:03,675 - INFO - Devices (1):
+2026-05-13 09:18:03,675 - INFO - Serial 1DFXDW2, Asset Tag: 787489, Model: OptiPlex 7060
+2026-05-13 09:18:03,675 - INFO - 
+2026-05-13 09:18:03,675 - INFO - User details: e216229, Swanson, Janolee N, Janolee.Swanson@aps.edu 
+2026-05-13 09:18:03,675 - INFO - Devices (1):
+2026-05-13 09:18:03,675 - INFO - Serial 35DWKY3, Asset Tag: 937534, Model: Latitude 5340
+2026-05-13 09:18:03,675 - INFO - 
+2026-05-13 09:18:03,675 - INFO - User details: e140096, Hileman, Adam C, adam.hileman@aps.edu 
+2026-05-13 09:18:03,675 - INFO - Devices (1):
+2026-05-13 09:18:03,675 - INFO - Serial JR0VVG3, Asset Tag: 897550, Model: Latitude 5320
+2026-05-13 09:18:03,675 - INFO - 
+2026-05-13 09:18:03,675 - INFO - User details: e226431, Jaure, Hannah M, Hannah.Jaure@aps.edu 
+2026-05-13 09:18:03,675 - INFO - Devices (1):
+2026-05-13 09:18:03,675 - INFO - Serial 2SCWKY3, Asset Tag: 937110, Model: Latitude 5340
+2026-05-13 09:18:03,675 - INFO - 
+2026-05-13 09:18:03,675 - INFO - User details: e141161, Potter, John M, john.potter@aps.edu 
+2026-05-13 09:18:03,675 - INFO - Devices (1):
+2026-05-13 09:18:03,675 - INFO - Serial , Asset Tag: , Model: Latitude 5310 2-in-1
+2026-05-13 09:18:03,675 - INFO - 
+2026-05-13 09:18:03,675 - INFO - User details: e200686, Barela, Deanna M, deanna.barela@aps.edu 
+2026-05-13 09:18:03,675 - INFO - Devices (1):
+2026-05-13 09:18:03,675 - INFO - Serial 961VVG3, Asset Tag: 899622, Model: Latitude 5320
+2026-05-13 09:18:03,675 - INFO - 
+2026-05-13 09:18:03,675 - INFO - User details: e125551, Christmas, Tia V, christmas@aps.edu 
+2026-05-13 09:18:03,675 - INFO - Devices (1):
+2026-05-13 09:18:03,675 - INFO - Serial 2UA6031PCT, Asset Tag: 732892, Model: HP Z230 Tower Workstation
+2026-05-13 09:18:03,675 - INFO - 
+2026-05-13 09:18:03,675 - INFO - User details: e209582, Ryder, Tyson R, Tyson.Ryder@aps.edu 
+2026-05-13 09:18:03,675 - INFO - Devices (1):
+2026-05-13 09:18:03,675 - INFO - Serial , Asset Tag: , Model: 
+2026-05-13 09:18:03,675 - INFO - 
+2026-05-13 09:18:03,675 - INFO - User details: e123085, Gonzalez, Shashanna, gonzalez_sh@aps.edu 
+2026-05-13 09:18:03,675 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial F7NNW52, Asset Tag: 729030, Model: OptiPlex 9030 AIO
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e141886, Sanchez, Angelic N, Angelic.Sanchez@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial 51DMLS3, Asset Tag: 920392, Model: Latitude 5340
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e206530, Bur, Candi, Candace.Bur@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial 1W7L203, Asset Tag: 838807, Model: Latitude 5310 2-in-1
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e216232, Green, Curtis B, Curtis.Green@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial BBDWKY3, Asset Tag: 936367, Model: Latitude 5340
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e225725, Haji Sadegh, Nahideh, Nahideh.Hajisadegh@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial 30HWKY3, Asset Tag: 937794, Model: Latitude 5340
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e207620, Salazar, Kenneth R, Kenneth.Salazar@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial 895VVG3, Asset Tag: 899202, Model: Latitude 5320
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e121965, Richards, Lisa G, Lisa.Richards1@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial 19RF4D3, Asset Tag: 861238, Model: Latitude 7420
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e223076, Cortez, Veronica, Veronica.Cortez@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial 7K86FG3, Asset Tag: 880446, Model: Latitude 5320
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e226337, Cebada, Gabriel J, Gabriel.Cebada@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial 3B3PGX1, Asset Tag: , Model: Precision T3600
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e132708, Freire, Patricio E, freire@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial BBXTVG3, Asset Tag: 897928, Model: Latitude 5320
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e217181, Dorado Avila, Lluvia P, Lluvia.DoradoAvila@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial 568L203, Asset Tag: 838780, Model: Latitude 5310 2-in-1
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e139298, Brody, Landrick O, Landrick.Brody@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial 6P7HXG2, Asset Tag: 738028, Model: OptiPlex 7440 AIO
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e126494, Koenigsfeld, Rachael L, rachael.koenigsfeld@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial 9N1J1S2, Asset Tag: 792288, Model: OptiPlex 7460 AIO
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e126783, Gonzales, Valerie J, gonzales_val@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial JSX5WG3, Asset Tag: 845440, Model: Latitude 5320
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e134330, Washington, Stacy L, washington_st@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial 1L86FG3, Asset Tag: 880795, Model: Latitude 5320
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e136357, Barnes, Lisa R, barnes_l@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial 336VVG3, Asset Tag: 880961, Model: Latitude 5320
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e112970, Appel, Allen J, Allen.Appel@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial 9T9S303, Asset Tag: 839695, Model: Latitude 3310
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e219750, Dorman Nielsen, Loretta L, Loretta.Dormannielsen@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial 73Y5WG3, Asset Tag: 899358, Model: Latitude 5320
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e207212, Nevarez, Veronica, Veronica.Nevarez@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial DHW5WG3, Asset Tag: 845426, Model: Latitude 5320
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e223570, Paz Mendoza, Ricardo, Ricardo.Pazmendoza@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial 8Y8XMH2, Asset Tag: 759564, Model: Latitude 7480
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e219807, Gallegos, Tatiana R, Tatiana.Gallegos@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial FW96FG3, Asset Tag: 880317, Model: Latitude 5320
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,676 - INFO - User details: e125092, Mesa, Christine G, mesa@aps.edu 
+2026-05-13 09:18:03,676 - INFO - Devices (1):
+2026-05-13 09:18:03,676 - INFO - Serial DYSTJW2, Asset Tag: 830113, Model: Latitude 5300 2-in-1
+2026-05-13 09:18:03,676 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e104072, Trace, Mary M, molumby@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial 8V9S303, Asset Tag: 839722, Model: Latitude 3310
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e141739, Flores, Mark, mark.flores@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial J2DMLS3, Asset Tag: 920405, Model: Latitude 5340
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e216939, Cordero Aguilar, Nataly S, Nataly.CorderoAguilar@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial CDBMLS3, Asset Tag: 920856, Model: Latitude 5340
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e223372, Benavidez, Mario, MARIO.BENAVIDEZ@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial 3F2VVG3, Asset Tag: 898754, Model: Latitude 5320
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e222191, Lujan, Nikole A, Nikole.Lujan@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial 7Y6VVG3, Asset Tag: 897454, Model: Latitude 5320
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e133339, Crouch, Melissa M, wortzman_m@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial GKDWKY3, Asset Tag: 936735, Model: Latitude 5340
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e102758, Kane, John S, kane@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial F1DMLS3, Asset Tag: 920419, Model: Latitude 5340
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e203146, Griego, Elizabeth Y, Elizabeth.Griego@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial HPLGW52, Asset Tag: 731744, Model: OptiPlex 3030 AIO
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e207990, Bibb, David T, David.Bibb@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial 9VFWKY3, Asset Tag: 938418, Model: Latitude 5340
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e227331, Duran, Gracelyn C, Gracelyn.Duran@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial JJHWKY3, Asset Tag: 937724, Model: Latitude 5340
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: E215427, Ramirez, Shantelle, Shantelle.Baca@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial 445VVG3, Asset Tag: 899861, Model: Latitude 5320
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e219080, Aguilar, Daisy J, Daisy.Aguilar@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial 12SL4Y3, Asset Tag: 932231, Model: Latitude 5340
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e137450, Chiquito, Millie R, chiquito@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial 899L203, Asset Tag: 839387, Model: Latitude 5310 2-in-1
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e204934, Telles, Adrian S, Adrian.Telles@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial 36GWKY3, Asset Tag: 937560, Model: Latitude 5340
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e219293, Broman, Miranda E, Miranda.Broman@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial FMFWKY3, Asset Tag: 936445, Model: Latitude 5340
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e131931, Hoover, Seth S, hoover_c@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial 7T8KRV3, Asset Tag: 919543, Model: Latitude 7440
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e225153, Toleman, Samantha B, Samantha.Toleman@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial 3BDWKY3, Asset Tag: 936295, Model: Latitude 5340
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e129231, Anderson, Maria K, anderson_mar@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial C4LJ103, Asset Tag: 837999, Model: Latitude 5310 2-in-1
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e218314, Aguilar, Briana A, Briana.Aguilar2@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial 6VJJ103, Asset Tag: 838128, Model: Latitude 5310 2-in-1
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e205860, Ocana, Allison A, Allison.Ocana@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial 4MCWKY3, Asset Tag: 938189, Model: Latitude 5340
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e204989, Lathan, Kyle T, Kyle.Lathan@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial HP4VVG3, Asset Tag: 899119, Model: Latitude 5320
+2026-05-13 09:18:03,677 - INFO - 
+2026-05-13 09:18:03,677 - INFO - User details: e129948, Lopez, Cristina F, cristina.lopez@aps.edu 
+2026-05-13 09:18:03,677 - INFO - Devices (1):
+2026-05-13 09:18:03,677 - INFO - Serial 4HJWKY3, Asset Tag: 938075, Model: Latitude 5340
+2026-05-13 09:18:03,678 - INFO - 
+2026-05-13 09:18:03,678 - INFO - User details: e223635, Frias Hernandez, Francisco J, Francisco.Friashernandez@aps.edu 
+2026-05-13 09:18:03,678 - INFO - Devices (1):
+2026-05-13 09:18:03,678 - INFO - Serial 54SL4Y3, Asset Tag: 932273, Model: Latitude 5340
+2026-05-13 09:18:03,678 - INFO - 
+2026-05-13 09:18:03,678 - INFO - User details: e131542, Kemp, Sharene K, miller_sk@aps.edu 
+2026-05-13 09:18:03,678 - INFO - Devices (1):
+2026-05-13 09:18:03,678 - INFO - Serial 3SJJ103, Asset Tag: 838155, Model: Latitude 5310 2-in-1
+2026-05-13 09:18:03,678 - INFO - 
+2026-05-13 09:18:03,678 - INFO - User details: e225747, Garcia, Isaiah R, Isaiah.Garcia2@aps.edu 
+2026-05-13 09:18:03,678 - INFO - Devices (1):
+2026-05-13 09:18:03,678 - INFO - Serial 2LYTVG3, Asset Tag: 898801, Model: Latitude 5320
+2026-05-13 09:18:03,678 - INFO - 
+2026-05-13 09:18:03,678 - INFO - User details: e116664, Lee, Dana L, Dana.Lee1@aps.edu 
+2026-05-13 09:18:03,678 - INFO - Devices (1):
+2026-05-13 09:18:03,678 - INFO - Serial 8PDWKY3, Asset Tag: 934952, Model: Latitude 5340
+2026-05-13 09:18:03,678 - INFO - 
+2026-05-13 09:18:03,678 - INFO - Asking user for confirmation before sending emails.
+2026-05-13 09:18:03,678 - INFO - WARNING: Email will be sent to 58 users. Test mode? True
+2026-05-13 09:18:08,036 - INFO - User chose not to send emails. Exiting.

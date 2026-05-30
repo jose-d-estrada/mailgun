@@ -1,0 +1,972 @@
+2026-04-30 09:27:33,314 - INFO - Test mode enabled?: True
+2026-04-30 09:27:33,314 - INFO - Importing Mailgun api key from Keeper...
+2026-04-30 09:27:33,643 - INFO - Importing users and their device data from CSV file win11_upgrade_ts_devices_1.csv...
+2026-04-30 09:27:33,646 - INFO - Successfully imported 137 users.
+2026-04-30 09:27:33,646 - INFO - Imported user and device data is below:
+2026-04-30 09:27:33,646 - INFO - 
+2026-04-30 09:27:33,646 - INFO - User details: e223778, Preachers, Alaina, Alaina.Preachers@aps.edu 
+2026-04-30 09:27:33,646 - INFO - Devices (1):
+2026-04-30 09:27:33,646 - INFO - Serial FNHP763, Asset Tag: 840120, Model: Latitude 3310
+2026-04-30 09:27:33,646 - INFO - 
+2026-04-30 09:27:33,646 - INFO - User details: e204920, Kappus, Matt D, Matthew.Kappus@aps.edu 
+2026-04-30 09:27:33,646 - INFO - Devices (1):
+2026-04-30 09:27:33,647 - INFO - Serial 6THWKY3, Asset Tag: 936207, Model: Latitude 5340
+2026-04-30 09:27:33,647 - INFO - 
+2026-04-30 09:27:33,647 - INFO - User details: e123547, Grant, Courtney L, grant_c@aps.edu 
+2026-04-30 09:27:33,647 - INFO - Devices (1):
+2026-04-30 09:27:33,647 - INFO - Serial F33VVG3, Asset Tag: 898309, Model: Latitude 5320
+2026-04-30 09:27:33,647 - INFO - 
+2026-04-30 09:27:33,647 - INFO - User details: e217538, Ortiz, Valerie A, Valerie.Ortiz2@aps.edu 
+2026-04-30 09:27:33,647 - INFO - Devices (1):
+2026-04-30 09:27:33,647 - INFO - Serial 42BQMQ2, Asset Tag: 781023, Model: Latitude 7390 2-in-1
+2026-04-30 09:27:33,647 - INFO - 
+2026-04-30 09:27:33,647 - INFO - User details: e223816, Linam, Xavior J, Xavior.Linam@aps.edu 
+2026-04-30 09:27:33,647 - INFO - Devices (1):
+2026-04-30 09:27:33,647 - INFO - Serial 57KJ103, Asset Tag: 838212, Model: Latitude 5310 2-in-1
+2026-04-30 09:27:33,647 - INFO - 
+2026-04-30 09:27:33,647 - INFO - User details: e206645, Zamarripa, Angela C, Angela.Zamarripa@aps.edu 
+2026-04-30 09:27:33,647 - INFO - Devices (1):
+2026-04-30 09:27:33,648 - INFO - Serial 3HRJ103, Asset Tag: 838305, Model: Latitude 5310 2-in-1
+2026-04-30 09:27:33,648 - INFO - 
+2026-04-30 09:27:33,648 - INFO - User details: e136407, Meyer, Dawn M, Dawn.Meyer@aps.edu 
+2026-04-30 09:27:33,648 - INFO - Devices (1):
+2026-04-30 09:27:33,648 - INFO - Serial 1NWN103, Asset Tag: 838359, Model: Latitude 5310 2-in-1
+2026-04-30 09:27:33,648 - INFO - 
+2026-04-30 09:27:33,648 - INFO - User details: e200823, Kwiatkowski, Stacey, Stacey.Kwiatkowski@aps.edu 
+2026-04-30 09:27:33,648 - INFO - Devices (1):
+2026-04-30 09:27:33,648 - INFO - Serial 6NWN103, Asset Tag: 838379, Model: Latitude 5310 2-in-1
+2026-04-30 09:27:33,648 - INFO - 
+2026-04-30 09:27:33,648 - INFO - User details: e127465, Barreras, Liza R, barreras_l@aps.edu 
+2026-04-30 09:27:33,648 - INFO - Devices (1):
+2026-04-30 09:27:33,648 - INFO - Serial 71XN103, Asset Tag: 838430, Model: Latitude 5310 2-in-1
+2026-04-30 09:27:33,648 - INFO - 
+2026-04-30 09:27:33,648 - INFO - User details: e211006, Consola, Hong, Hong.Consola@aps.edu 
+2026-04-30 09:27:33,648 - INFO - Devices (1):
+2026-04-30 09:27:33,648 - INFO - Serial 4DDJ103, Asset Tag: 838466, Model: Latitude 5310 2-in-1
+2026-04-30 09:27:33,648 - INFO - 
+2026-04-30 09:27:33,648 - INFO - User details: e125667, Gonzales, Lindsey J, Lindsey.Gonzales@aps.edu 
+2026-04-30 09:27:33,649 - INFO - Devices (1):
+2026-04-30 09:27:33,649 - INFO - Serial 7VGL203, Asset Tag: 838694, Model: Latitude 5310 2-in-1
+2026-04-30 09:27:33,649 - INFO - 
+2026-04-30 09:27:33,649 - INFO - User details: e206720, Truelock, Amanda S, Amanda.Truelock@aps.edu 
+2026-04-30 09:27:33,649 - INFO - Devices (1):
+2026-04-30 09:27:33,649 - INFO - Serial D08L203, Asset Tag: 838814, Model: Latitude 5310 2-in-1
+2026-04-30 09:27:33,649 - INFO - 
+2026-04-30 09:27:33,649 - INFO - User details: e225673, Miramontes Yvon, Jayden E, Jayden.Miramontesyvon@aps.edu 
+2026-04-30 09:27:33,649 - INFO - Devices (1):
+2026-04-30 09:27:33,649 - INFO - Serial 1F9L203, Asset Tag: 839031, Model: Latitude 5310 2-in-1
+2026-04-30 09:27:33,649 - INFO - 
+2026-04-30 09:27:33,649 - INFO - User details: e016855, Palacios Jauregui, Claudia, Claudia.Palacios-jaurequi@aps.edu 
+2026-04-30 09:27:33,649 - INFO - Devices (1):
+2026-04-30 09:27:33,649 - INFO - Serial 3SGL203, Asset Tag: 839276, Model: Latitude 5310 2-in-1
+2026-04-30 09:27:33,649 - INFO - 
+2026-04-30 09:27:33,649 - INFO - User details: e206620, Arellano, Rosealba, Rosealba.Arellano@aps.edu 
+2026-04-30 09:27:33,649 - INFO - Devices (1):
+2026-04-30 09:27:33,649 - INFO - Serial DNHP763, Asset Tag: 840122, Model: Latitude 3310
+2026-04-30 09:27:33,649 - INFO - 
+2026-04-30 09:27:33,649 - INFO - User details: e136660, Rodriguez, James R, JAMES.RODRIGUEZ@aps.edu 
+2026-04-30 09:27:33,649 - INFO - Devices (1):
+2026-04-30 09:27:33,649 - INFO - Serial 2D3VVG3, Asset Tag: 845122, Model: Latitude 5320
+2026-04-30 09:27:33,649 - INFO - 
+2026-04-30 09:27:33,649 - INFO - User details: e200069, Ruelas, Maira A, Maira.Ruelas@aps.edu 
+2026-04-30 09:27:33,650 - INFO - Devices (1):
+2026-04-30 09:27:33,650 - INFO - Serial 5C3VVG3, Asset Tag: 845127, Model: Latitude 5320
+2026-04-30 09:27:33,650 - INFO - 
+2026-04-30 09:27:33,650 - INFO - User details: e219982, Perales, Patty M, Patricia.Perales@aps.edu 
+2026-04-30 09:27:33,650 - INFO - Devices (1):
+2026-04-30 09:27:33,650 - INFO - Serial 4RX6WG3, Asset Tag: 845430, Model: Latitude 5320
+2026-04-30 09:27:33,650 - INFO - 
+2026-04-30 09:27:33,650 - INFO - User details: e219128, Benavidez, Claudia A, Claudia.Benavidez@aps.edu 
+2026-04-30 09:27:33,650 - INFO - Devices (1):
+2026-04-30 09:27:33,650 - INFO - Serial 2VX6WG3, Asset Tag: 845558, Model: Latitude 5320
+2026-04-30 09:27:33,650 - INFO - 
+2026-04-30 09:27:33,650 - INFO - User details: e124344, Pandolfo, Diana D, pandolfo@aps.edu 
+2026-04-30 09:27:33,650 - INFO - Devices (1):
+2026-04-30 09:27:33,650 - INFO - Serial DBZ5WG3, Asset Tag: 845594, Model: Latitude 5320
+2026-04-30 09:27:33,650 - INFO - 
+2026-04-30 09:27:33,650 - INFO - User details: e220527, Ruiz, Jenalyn R, Jenalyn.Ruiz@aps.edu 
+2026-04-30 09:27:33,650 - INFO - Devices (1):
+2026-04-30 09:27:33,650 - INFO - Serial FBY5WG3, Asset Tag: 845656, Model: Latitude 5320
+2026-04-30 09:27:33,650 - INFO - 
+2026-04-30 09:27:33,650 - INFO - User details: e223390, Frias De Vergara, Dulce M, Dulce.Friasdevergara@aps.edu 
+2026-04-30 09:27:33,650 - INFO - Devices (1):
+2026-04-30 09:27:33,650 - INFO - Serial B45RZ93, Asset Tag: 862086, Model: Latitude 5320
+2026-04-30 09:27:33,650 - INFO - 
+2026-04-30 09:27:33,650 - INFO - User details: e212193, Aragon, Amalia M, Amalia.Aragon@aps.edu 
+2026-04-30 09:27:33,651 - INFO - Devices (1):
+2026-04-30 09:27:33,651 - INFO - Serial 31B6FG3, Asset Tag: 880480, Model: Latitude 5320
+2026-04-30 09:27:33,651 - INFO - 
+2026-04-30 09:27:33,651 - INFO - User details: e206153, Quintana, Sylvia C, Sylvia.Quintana@aps.edu 
+2026-04-30 09:27:33,651 - INFO - Devices (1):
+2026-04-30 09:27:33,651 - INFO - Serial 3596FG3, Asset Tag: 880683, Model: Latitude 5320
+2026-04-30 09:27:33,651 - INFO - 
+2026-04-30 09:27:33,651 - INFO - User details: e011661, Barreras, Janice L, barreras_ja@aps.edu 
+2026-04-30 09:27:33,651 - INFO - Devices (1):
+2026-04-30 09:27:33,651 - INFO - Serial 305VVG3, Asset Tag: 897101, Model: Latitude 5320
+2026-04-30 09:27:33,651 - INFO - 
+2026-04-30 09:27:33,651 - INFO - User details: e222277, Maitland, Tammy A, Tammy.Maitland@aps.edu 
+2026-04-30 09:27:33,651 - INFO - Devices (1):
+2026-04-30 09:27:33,651 - INFO - Serial JN5VVG3, Asset Tag: 897197, Model: Latitude 5320
+2026-04-30 09:27:33,651 - INFO - 
+2026-04-30 09:27:33,651 - INFO - User details: e206629, Padilla, Melissa A, MELISSA.PADILLA@aps.edu 
+2026-04-30 09:27:33,651 - INFO - Devices (1):
+2026-04-30 09:27:33,651 - INFO - Serial FT2VVG3, Asset Tag: 897344, Model: Latitude 5320
+2026-04-30 09:27:33,651 - INFO - 
+2026-04-30 09:27:33,651 - INFO - User details: e225917, Bloom, Susan M, Susan.Bloom@aps.edu 
+2026-04-30 09:27:33,651 - INFO - Devices (1):
+2026-04-30 09:27:33,651 - INFO - Serial FQ2VVG3, Asset Tag: 897358, Model: Latitude 5320
+2026-04-30 09:27:33,651 - INFO - 
+2026-04-30 09:27:33,651 - INFO - User details: e508438, Gaytan Torres, Litzi, e508438@aps.edu 
+2026-04-30 09:27:33,651 - INFO - Devices (1):
+2026-04-30 09:27:33,651 - INFO - Serial DV2VVG3, Asset Tag: 897362, Model: Latitude 5320
+2026-04-30 09:27:33,651 - INFO - 
+2026-04-30 09:27:33,651 - INFO - User details: e503349, Palomo, Ashley, e503349@aps.edu 
+2026-04-30 09:27:33,651 - INFO - Devices (1):
+2026-04-30 09:27:33,652 - INFO - Serial 1D6VVG3, Asset Tag: 897850, Model: Latitude 5320
+2026-04-30 09:27:33,652 - INFO - 
+2026-04-30 09:27:33,652 - INFO - User details: e218531, Leclair, Jennifer A, Jennifer.Leclair@aps.edu 
+2026-04-30 09:27:33,652 - INFO - Devices (1):
+2026-04-30 09:27:33,652 - INFO - Serial F6X5WG3, Asset Tag: 898510, Model: Latitude 5320
+2026-04-30 09:27:33,652 - INFO - 
+2026-04-30 09:27:33,652 - INFO - User details: e133202, Hunter, Heather L, Heather.Hunter@aps.edu 
+2026-04-30 09:27:33,652 - INFO - Devices (1):
+2026-04-30 09:27:33,652 - INFO - Serial G65VVG3, Asset Tag: 898615, Model: Latitude 5320
+2026-04-30 09:27:33,652 - INFO - 
+2026-04-30 09:27:33,652 - INFO - User details: e207711, Costello, Kate M, Kate.Costello@aps.edu 
+2026-04-30 09:27:33,652 - INFO - Devices (1):
+2026-04-30 09:27:33,652 - INFO - Serial DZ1VVG3, Asset Tag: 898665, Model: Latitude 5320
+2026-04-30 09:27:33,652 - INFO - 
+2026-04-30 09:27:33,652 - INFO - User details: e131184, Apodaca, Erica R, apodaca_e@aps.edu 
+2026-04-30 09:27:33,652 - INFO - Devices (1):
+2026-04-30 09:27:33,652 - INFO - Serial 1G4VVG3, Asset Tag: 898679, Model: Latitude 5320
+2026-04-30 09:27:33,652 - INFO - 
+2026-04-30 09:27:33,652 - INFO - User details: e222696, Woo, Jeanette M, Jeanette.Woo@aps.edu 
+2026-04-30 09:27:33,652 - INFO - Devices (1):
+2026-04-30 09:27:33,652 - INFO - Serial CG2VVG3, Asset Tag: 898840, Model: Latitude 5320
+2026-04-30 09:27:33,652 - INFO - 
+2026-04-30 09:27:33,652 - INFO - User details: e212319, Silva, Juanita J, Juanita.Silva@aps.edu 
+2026-04-30 09:27:33,652 - INFO - Devices (1):
+2026-04-30 09:27:33,652 - INFO - Serial BG2VVG3, Asset Tag: 898843, Model: Latitude 5320
+2026-04-30 09:27:33,652 - INFO - 
+2026-04-30 09:27:33,652 - INFO - User details: e128604, Hand, Donnelle L, hand_d@aps.edu 
+2026-04-30 09:27:33,652 - INFO - Devices (1):
+2026-04-30 09:27:33,652 - INFO - Serial D85VVG3, Asset Tag: 899124, Model: Latitude 5320
+2026-04-30 09:27:33,652 - INFO - 
+2026-04-30 09:27:33,653 - INFO - User details: e105619, Sweeney, Melissa A, SWEENEY_ME@aps.edu 
+2026-04-30 09:27:33,653 - INFO - Devices (1):
+2026-04-30 09:27:33,653 - INFO - Serial 20Y5WG3, Asset Tag: 899150, Model: Latitude 5320
+2026-04-30 09:27:33,653 - INFO - 
+2026-04-30 09:27:33,653 - INFO - User details: e221976, Massey, Kaitlan R, Kaitlan.Massey@aps.edu 
+2026-04-30 09:27:33,653 - INFO - Devices (1):
+2026-04-30 09:27:33,653 - INFO - Serial J7WTVG3, Asset Tag: 899191, Model: Latitude 5320
+2026-04-30 09:27:33,653 - INFO - 
+2026-04-30 09:27:33,653 - INFO - User details: e204831, Zamora, Mario D, Mario.Zamora@aps.edu 
+2026-04-30 09:27:33,653 - INFO - Devices (1):
+2026-04-30 09:27:33,653 - INFO - Serial 462VVG3, Asset Tag: 899270, Model: Latitude 5320
+2026-04-30 09:27:33,653 - INFO - 
+2026-04-30 09:27:33,653 - INFO - User details: e220993, Munoz Garcia, Alfredo, Alfredo.Munozgarcia@aps.edu 
+2026-04-30 09:27:33,653 - INFO - Devices (1):
+2026-04-30 09:27:33,653 - INFO - Serial HW3VVG3, Asset Tag: 899494, Model: Latitude 5320
+2026-04-30 09:27:33,653 - INFO - 
+2026-04-30 09:27:33,653 - INFO - User details: e222397, Yershevich, Galina, Galina.Yershevich@aps.edu 
+2026-04-30 09:27:33,653 - INFO - Devices (1):
+2026-04-30 09:27:33,653 - INFO - Serial B17VVG3, Asset Tag: 899516, Model: Latitude 5320
+2026-04-30 09:27:33,653 - INFO - 
+2026-04-30 09:27:33,653 - INFO - User details: e218300, Ortiz Flores, Diona R, Diona.OrtizFlores@aps.edu 
+2026-04-30 09:27:33,653 - INFO - Devices (1):
+2026-04-30 09:27:33,653 - INFO - Serial C61VVG3, Asset Tag: 899650, Model: Latitude 5320
+2026-04-30 09:27:33,653 - INFO - 
+2026-04-30 09:27:33,653 - INFO - User details: e221170, Marchiondo, Katelyn J, Katelyn.Marchiondo@aps.edu 
+2026-04-30 09:27:33,654 - INFO - Devices (1):
+2026-04-30 09:27:33,654 - INFO - Serial 29WTVG3, Asset Tag: 899815, Model: Latitude 5320
+2026-04-30 09:27:33,654 - INFO - 
+2026-04-30 09:27:33,654 - INFO - User details: e137328, Wade, Katherine A, wade_k@aps.edu 
+2026-04-30 09:27:33,654 - INFO - Devices (1):
+2026-04-30 09:27:33,654 - INFO - Serial G45VVG3, Asset Tag: 899922, Model: Latitude 5320
+2026-04-30 09:27:33,654 - INFO - 
+2026-04-30 09:27:33,654 - INFO - User details: e218677, Ervin, Romalynn M, Romalynn.Ervin@aps.edu 
+2026-04-30 09:27:33,654 - INFO - Devices (1):
+2026-04-30 09:27:33,654 - INFO - Serial DDCMLS3, Asset Tag: 919935, Model: Latitude 5340
+2026-04-30 09:27:33,654 - INFO - 
+2026-04-30 09:27:33,654 - INFO - User details: e227145, Baldonado, Jade A, Jade.Baldonado@aps.edu 
+2026-04-30 09:27:33,654 - INFO - Devices (1):
+2026-04-30 09:27:33,654 - INFO - Serial 5ZBMLS3, Asset Tag: 920137, Model: Latitude 5340
+2026-04-30 09:27:33,654 - INFO - 
+2026-04-30 09:27:33,654 - INFO - User details: e141739, Flores, Mark, mark.flores@aps.edu 
+2026-04-30 09:27:33,654 - INFO - Devices (1):
+2026-04-30 09:27:33,654 - INFO - Serial J2DMLS3, Asset Tag: 920405, Model: Latitude 5340
+2026-04-30 09:27:33,654 - INFO - 
+2026-04-30 09:27:33,654 - INFO - User details: e217296, Vallejos, Julia G, Julia.Vallejos@aps.edu 
+2026-04-30 09:27:33,654 - INFO - Devices (1):
+2026-04-30 09:27:33,654 - INFO - Serial 807MLS3, Asset Tag: 920615, Model: Latitude 5340
+2026-04-30 09:27:33,654 - INFO - 
+2026-04-30 09:27:33,654 - INFO - User details: e223194, Aguinaga, Dayani D, Dayani.Aguinaga@aps.edu 
+2026-04-30 09:27:33,654 - INFO - Devices (1):
+2026-04-30 09:27:33,654 - INFO - Serial BZ8MLS3, Asset Tag: 920863, Model: Latitude 5340
+2026-04-30 09:27:33,655 - INFO - 
+2026-04-30 09:27:33,655 - INFO - User details: e213323, Parra, Kelliann N, Kelliann.Parra@aps.edu 
+2026-04-30 09:27:33,655 - INFO - Devices (1):
+2026-04-30 09:27:33,655 - INFO - Serial JX8MLS3, Asset Tag: 920872, Model: Latitude 5340
+2026-04-30 09:27:33,655 - INFO - 
+2026-04-30 09:27:33,655 - INFO - User details: e216734, Obrien, Amy A, Amy.Obrien@aps.edu 
+2026-04-30 09:27:33,655 - INFO - Devices (1):
+2026-04-30 09:27:33,655 - INFO - Serial DDGWKY3, Asset Tag: 936480, Model: Latitude 5340
+2026-04-30 09:27:33,655 - INFO - 
+2026-04-30 09:27:33,655 - INFO - User details: e214274, Angeles, Eden A, Eden.Angeles@aps.edu 
+2026-04-30 09:27:33,655 - INFO - Devices (1):
+2026-04-30 09:27:33,655 - INFO - Serial G3DWKY3, Asset Tag: 936551, Model: Latitude 5340
+2026-04-30 09:27:33,655 - INFO - 
+2026-04-30 09:27:33,655 - INFO - User details: e222643, Willson, Chelsea L, Chelsea.Willson@aps.edu 
+2026-04-30 09:27:33,655 - INFO - Devices (1):
+2026-04-30 09:27:33,655 - INFO - Serial DTFWKY3, Asset Tag: 936644, Model: Latitude 5340
+2026-04-30 09:27:33,655 - INFO - 
+2026-04-30 09:27:33,656 - INFO - User details: e212682, Saul, Maureen C, Maureen.Saul@aps.edu 
+2026-04-30 09:27:33,656 - INFO - Devices (1):
+2026-04-30 09:27:33,656 - INFO - Serial FKCWKY3, Asset Tag: 936664, Model: Latitude 5340
+2026-04-30 09:27:33,656 - INFO - 
+2026-04-30 09:27:33,656 - INFO - User details: e225070, Jobe, Callahan M, Callahan.Jobe@aps.edu 
+2026-04-30 09:27:33,656 - INFO - Devices (1):
+2026-04-30 09:27:33,656 - INFO - Serial HRCWKY3, Asset Tag: 937245, Model: Latitude 5340
+2026-04-30 09:27:33,656 - INFO - 
+2026-04-30 09:27:33,656 - INFO - User details: e224960, Hardin, Neysa R, Neysa.Hardin@aps.edu 
+2026-04-30 09:27:33,656 - INFO - Devices (1):
+2026-04-30 09:27:33,657 - INFO - Serial 4RHWKY3, Asset Tag: 937423, Model: Latitude 5340
+2026-04-30 09:27:33,657 - INFO - 
+2026-04-30 09:27:33,657 - INFO - User details: e208254, Lopez, Daniel V, Daniel.Lopez@aps.edu 
+2026-04-30 09:27:33,657 - INFO - Devices (1):
+2026-04-30 09:27:33,657 - INFO - Serial 5WRXDD3, Asset Tag: 850767, Model: Latitude 5430 Rugged
+2026-04-30 09:27:33,657 - INFO - 
+2026-04-30 09:27:33,657 - INFO - User details: e219991, English, Alice S, Alice.English@aps.edu 
+2026-04-30 09:27:33,657 - INFO - Devices (1):
+2026-04-30 09:27:33,657 - INFO - Serial 6KCMLS3, Asset Tag: 920361, Model: Latitude 5340
+2026-04-30 09:27:33,657 - INFO - 
+2026-04-30 09:27:33,657 - INFO - User details: e077120, Sierra, Catherine A, Catherine.Sierra@aps.edu 
+2026-04-30 09:27:33,657 - INFO - Devices (1):
+2026-04-30 09:27:33,657 - INFO - Serial HVCWKY3, Asset Tag: 937899, Model: Latitude 5340
+2026-04-30 09:27:33,657 - INFO - 
+2026-04-30 09:27:33,657 - INFO - User details: e206098, Winter, Brock T, Brock.Winter@aps.edu 
+2026-04-30 09:27:33,658 - INFO - Devices (1):
+2026-04-30 09:27:33,658 - INFO - Serial C5BMLS3, Asset Tag: 919999, Model: Latitude 5340
+2026-04-30 09:27:33,658 - INFO - 
+2026-04-30 09:27:33,658 - INFO - User details: e223468, Alarcon, MaryAnn L, Maryann.Alarcon@aps.edu 
+2026-04-30 09:27:33,658 - INFO - Devices (1):
+2026-04-30 09:27:33,658 - INFO - Serial CL8MLS3, Asset Tag: 920008, Model: Latitude 5340
+2026-04-30 09:27:33,660 - INFO - 
+2026-04-30 09:27:33,660 - INFO - User details: e218415, Coverdale, Victoria R, Victoria.Coverdale@aps.edu 
+2026-04-30 09:27:33,660 - INFO - Devices (1):
+2026-04-30 09:27:33,660 - INFO - Serial JK9MLS3, Asset Tag: 920238, Model: Latitude 5340
+2026-04-30 09:27:33,660 - INFO - 
+2026-04-30 09:27:33,660 - INFO - User details: e140652, Tafoya, Diane E, Diane.Tafoya@aps.edu 
+2026-04-30 09:27:33,660 - INFO - Devices (1):
+2026-04-30 09:27:33,660 - INFO - Serial GJ9L203, Asset Tag: 839454, Model: Latitude 5310 2-in-1
+2026-04-30 09:27:33,660 - INFO - 
+2026-04-30 09:27:33,660 - INFO - User details: e131617, Lujan, Edward M, lujan_e@aps.edu 
+2026-04-30 09:27:33,660 - INFO - Devices (1):
+2026-04-30 09:27:33,660 - INFO - Serial 5FB6FG3, Asset Tag: 880575, Model: Latitude 5320
+2026-04-30 09:27:33,660 - INFO - 
+2026-04-30 09:27:33,660 - INFO - User details: e132740, Brown Iv, Audie L, brown_au@aps.edu 
+2026-04-30 09:27:33,660 - INFO - Devices (1):
+2026-04-30 09:27:33,660 - INFO - Serial BT9S303, Asset Tag: 839721, Model: Latitude 3310
+2026-04-30 09:27:33,660 - INFO - 
+2026-04-30 09:27:33,660 - INFO - User details: e502367, Varelas, Monica, e502367@aps.edu 
+2026-04-30 09:27:33,660 - INFO - Devices (1):
+2026-04-30 09:27:33,660 - INFO - Serial 15C6Q93, Asset Tag: 862236, Model: Latitude 5320
+2026-04-30 09:27:33,660 - INFO - 
+2026-04-30 09:27:33,661 - INFO - User details: e132814, Sanchez, DionneNicole N, sanchez_di@aps.edu 
+2026-04-30 09:27:33,661 - INFO - Devices (1):
+2026-04-30 09:27:33,661 - INFO - Serial 1DHXDW2, Asset Tag: 787618, Model: OptiPlex 7060
+2026-04-30 09:27:33,661 - INFO - 
+2026-04-30 09:27:33,661 - INFO - User details: e222286, Pelletier, Jounghee, Jounghee.Pelletier@aps.edu 
+2026-04-30 09:27:33,661 - INFO - Devices (1):
+2026-04-30 09:27:33,661 - INFO - Serial DDB6FG3, Asset Tag: 880455, Model: Latitude 5320
+2026-04-30 09:27:33,661 - INFO - 
+2026-04-30 09:27:33,661 - INFO - User details: e115765, Saiz, Linda M, saiz_linda@aps.edu 
+2026-04-30 09:27:33,661 - INFO - Devices (1):
+2026-04-30 09:27:33,661 - INFO - Serial DH3VVG3, Asset Tag: 897251, Model: Latitude 5320
+2026-04-30 09:27:33,661 - INFO - 
+2026-04-30 09:27:33,661 - INFO - User details: e204621, De La O, Elaine, Elaine.Delao@aps.edu 
+2026-04-30 09:27:33,661 - INFO - Devices (1):
+2026-04-30 09:27:33,661 - INFO - Serial 126VVG3, Asset Tag: 898159, Model: Latitude 5320
+2026-04-30 09:27:33,661 - INFO - 
+2026-04-30 09:27:33,661 - INFO - User details: e505895, Martinez, Chancey, e505895@aps.edu 
+2026-04-30 09:27:33,661 - INFO - Devices (1):
+2026-04-30 09:27:33,661 - INFO - Serial 50DWKY3, Asset Tag: 936996, Model: Latitude 5340
+2026-04-30 09:27:33,661 - INFO - 
+2026-04-30 09:27:33,661 - INFO - User details: e225897, Duncan, Monica, Monica.Duncan@aps.edu 
+2026-04-30 09:27:33,661 - INFO - Devices (1):
+2026-04-30 09:27:33,661 - INFO - Serial B6LJ103, Asset Tag: 838458, Model: Latitude 5310 2-in-1
+2026-04-30 09:27:33,661 - INFO - 
+2026-04-30 09:27:33,661 - INFO - User details: e134478, Esquibel, Barbara S, BARBARA.ESQUIBEL@aps.edu 
+2026-04-30 09:27:33,661 - INFO - Devices (1):
+2026-04-30 09:27:33,661 - INFO - Serial 1NDWKY3, Asset Tag: 938409, Model: Latitude 5340
+2026-04-30 09:27:33,661 - INFO - 
+2026-04-30 09:27:33,662 - INFO - User details: e223934, Anguiano, Teresa, Teresa.Anguiano@aps.edu 
+2026-04-30 09:27:33,662 - INFO - Devices (1):
+2026-04-30 09:27:33,662 - INFO - Serial BYWTVG3, Asset Tag: 897660, Model: Latitude 5320
+2026-04-30 09:27:33,662 - INFO - 
+2026-04-30 09:27:33,662 - INFO - User details: e224547, Bochenek, Samuel L, Samuel.Bochenek@aps.edu 
+2026-04-30 09:27:33,662 - INFO - Devices (1):
+2026-04-30 09:27:33,662 - INFO - Serial FMCWKY3, Asset Tag: 936102, Model: Latitude 5340
+2026-04-30 09:27:33,662 - INFO - 
+2026-04-30 09:27:33,662 - INFO - User details: e224579, Gifford, Taylor S, Taylor.Gifford@aps.edu 
+2026-04-30 09:27:33,662 - INFO - Devices (1):
+2026-04-30 09:27:33,662 - INFO - Serial BTHWKY3, Asset Tag: 936164, Model: Latitude 5340
+2026-04-30 09:27:33,662 - INFO - 
+2026-04-30 09:27:33,662 - INFO - User details: e225045, Saavedra, Nancy A, Nancy.Saavedra@aps.edu 
+2026-04-30 09:27:33,662 - INFO - Devices (1):
+2026-04-30 09:27:33,662 - INFO - Serial BQCWKY3, Asset Tag: 937248, Model: Latitude 5340
+2026-04-30 09:27:33,662 - INFO - 
+2026-04-30 09:27:33,662 - INFO - User details: e139642, Sadeghian, Roya Z, Roya.Sadeghian@aps.edu 
+2026-04-30 09:27:33,662 - INFO - Devices (1):
+2026-04-30 09:27:33,662 - INFO - Serial CZ6MLS3, Asset Tag: 920677, Model: Latitude 5340
+2026-04-30 09:27:33,662 - INFO - 
+2026-04-30 09:27:33,662 - INFO - User details: e114185, Anderson, Michael R, anderson_mi@aps.edu 
+2026-04-30 09:27:33,662 - INFO - Devices (1):
+2026-04-30 09:27:33,662 - INFO - Serial 5JGWKY3, Asset Tag: 937145, Model: Latitude 5340
+2026-04-30 09:27:33,662 - INFO - 
+2026-04-30 09:27:33,662 - INFO - User details: e503961, Kor, Amy, e503961@aps.edu 
+2026-04-30 09:27:33,662 - INFO - Devices (1):
+2026-04-30 09:27:33,662 - INFO - Serial 8BHF0B3, Asset Tag: 861802, Model: Latitude 5320
+2026-04-30 09:27:33,662 - INFO - 
+2026-04-30 09:27:33,662 - INFO - User details: e214787, Perez Gutierrez, Araceli, Araceli.PerezGutierrez@aps.edu 
+2026-04-30 09:27:33,662 - INFO - Devices (1):
+2026-04-30 09:27:33,662 - INFO - Serial 2J0F4D3, Asset Tag: 861210, Model: Latitude 7420
+2026-04-30 09:27:33,662 - INFO - 
+2026-04-30 09:27:33,662 - INFO - User details: e221707, Benally, Carissa L, Carissa.Benally@aps.edu 
+2026-04-30 09:27:33,662 - INFO - Devices (1):
+2026-04-30 09:27:33,662 - INFO - Serial H8JWKY3, Asset Tag: 936390, Model: Latitude 5340
+2026-04-30 09:27:33,663 - INFO - 
+2026-04-30 09:27:33,663 - INFO - User details: e214922, Mauldin, Teri L, Teri.Mauldin@aps.edu 
+2026-04-30 09:27:33,663 - INFO - Devices (1):
+2026-04-30 09:27:33,663 - INFO - Serial 4TRCDV2, Asset Tag: 786095, Model: OptiPlex 7460 AIO
+2026-04-30 09:27:33,663 - INFO - 
+2026-04-30 09:27:33,663 - INFO - User details: e138845, Berryman, Jennifer, jennifer.berryman@aps.edu 
+2026-04-30 09:27:33,663 - INFO - Devices (1):
+2026-04-30 09:27:33,663 - INFO - Serial 4TPCDV2, Asset Tag: 786096, Model: OptiPlex 7460 AIO
+2026-04-30 09:27:33,663 - INFO - 
+2026-04-30 09:27:33,663 - INFO - User details: e223799, Pacheco Estrada, Brenda I, Brenda.Pachecoestrada@aps.edu 
+2026-04-30 09:27:33,663 - INFO - Devices (1):
+2026-04-30 09:27:33,663 - INFO - Serial D6BBTV3, Asset Tag: 919623, Model: Latitude 7440
+2026-04-30 09:27:33,663 - INFO - 
+2026-04-30 09:27:33,663 - INFO - User details: e226120, Maldonado, Diana M, Diana.Maldonado@aps.edu 
+2026-04-30 09:27:33,663 - INFO - Devices (1):
+2026-04-30 09:27:33,663 - INFO - Serial 5KYTVG3, Asset Tag: 898833, Model: Latitude 5320
+2026-04-30 09:27:33,663 - INFO - 
+2026-04-30 09:27:33,663 - INFO - User details: e131497, New, Cynthia R, Cynthia.New@aps.edu 
+2026-04-30 09:27:33,663 - INFO - Devices (1):
+2026-04-30 09:27:33,663 - INFO - Serial 2VHWKY3, Asset Tag: 936898, Model: Latitude 5340
+2026-04-30 09:27:33,663 - INFO - 
+2026-04-30 09:27:33,663 - INFO - User details: e202195, Obrien, Allison D, Allison.Obrien@aps.edu 
+2026-04-30 09:27:33,663 - INFO - Devices (1):
+2026-04-30 09:27:33,663 - INFO - Serial 4Y96FG3, Asset Tag: 880515, Model: Latitude 5320
+2026-04-30 09:27:33,663 - INFO - 
+2026-04-30 09:27:33,663 - INFO - User details: e084112, Touloumis, Judith E, touloumis@aps.edu 
+2026-04-30 09:27:33,663 - INFO - Devices (1):
+2026-04-30 09:27:33,663 - INFO - Serial 605NRV3, Asset Tag: 919538, Model: Latitude 7440
+2026-04-30 09:27:33,663 - INFO - 
+2026-04-30 09:27:33,663 - INFO - User details: e211089, Hagler, Penny S, Penny.Hagler@aps.edu 
+2026-04-30 09:27:33,663 - INFO - Devices (1):
+2026-04-30 09:27:33,663 - INFO - Serial 5S4VVG3, Asset Tag: 897765, Model: Latitude 5320
+2026-04-30 09:27:33,663 - INFO - 
+2026-04-30 09:27:33,663 - INFO - User details: e220135, Holly, Danae S, Danae.Holly@aps.edu 
+2026-04-30 09:27:33,663 - INFO - Devices (1):
+2026-04-30 09:27:33,664 - INFO - Serial CM3VVG3, Asset Tag: 898147, Model: Latitude 5320
+2026-04-30 09:27:33,664 - INFO - 
+2026-04-30 09:27:33,664 - INFO - User details: , ,  
+2026-04-30 09:27:33,664 - INFO - Devices (3):
+2026-04-30 09:27:33,664 - INFO - Serial 2BKRDW2, Asset Tag: 787563, Model: OptiPlex 7060
+2026-04-30 09:27:33,664 - INFO - Serial 9GGM2Q3, Asset Tag: 846223, Model: OptiPlex 5490 AIO
+2026-04-30 09:27:33,664 - INFO - Serial JZ6QRT3, Asset Tag: 906067, Model: Precision 3460
+2026-04-30 09:27:33,664 - INFO - 
+2026-04-30 09:27:33,664 - INFO - User details: e226310, Sedillo, Michaela J, Michaela.Sedillo@aps.edu 
+2026-04-30 09:27:33,664 - INFO - Devices (1):
+2026-04-30 09:27:33,664 - INFO - Serial 84JWKY3, Asset Tag: 936993, Model: Latitude 5340
+2026-04-30 09:27:33,664 - INFO - 
+2026-04-30 09:27:33,664 - INFO - User details: e223201, Christophersen, Megan L, Megan.Christophersen@aps.edu 
+2026-04-30 09:27:33,664 - INFO - Devices (1):
+2026-04-30 09:27:33,664 - INFO - Serial 0, Asset Tag: 687789, Model: Latitude 5340
+2026-04-30 09:27:33,664 - INFO - 
+2026-04-30 09:27:33,664 - INFO - User details: e223384, Baca Aragon, Miriam, Miriam.Bacaaragon@aps.edu 
+2026-04-30 09:27:33,664 - INFO - Devices (1):
+2026-04-30 09:27:33,664 - INFO - Serial 7N4VVG3, Asset Tag: 899706, Model: Latitude 5320
+2026-04-30 09:27:33,664 - INFO - 
+2026-04-30 09:27:33,664 - INFO - User details: e115858, Zuni, Nina, zuni_n@aps.edu 
+2026-04-30 09:27:33,664 - INFO - Devices (1):
+2026-04-30 09:27:33,664 - INFO - Serial 1MLXNW2, Asset Tag: 835915, Model: Latitude 3310
+2026-04-30 09:27:33,664 - INFO - 
+2026-04-30 09:27:33,665 - INFO - User details: e040963, Fair, Roseanne, Roseanne.Ibarra@aps.edu 
+2026-04-30 09:27:33,665 - INFO - Devices (1):
+2026-04-30 09:27:33,665 - INFO - Serial GRSYZ93, Asset Tag: 861162, Model: Latitude 5320
+2026-04-30 09:27:33,665 - INFO - 
+2026-04-30 09:27:33,665 - INFO - User details: e132667, Pena, Amerida M, pena_a@aps.edu 
+2026-04-30 09:27:33,665 - INFO - Devices (1):
+2026-04-30 09:27:33,665 - INFO - Serial 5YP0JQ2, Asset Tag: 779359, Model: OptiPlex 5260 AIO
+2026-04-30 09:27:33,665 - INFO - 
+2026-04-30 09:27:33,665 - INFO - User details: e222750, Insausti, Jade E, Jade.Insausti@aps.edu 
+2026-04-30 09:27:33,665 - INFO - Devices (1):
+2026-04-30 09:27:33,665 - INFO - Serial 60CMLS3, Asset Tag: 920302, Model: Latitude 5340
+2026-04-30 09:27:33,665 - INFO - 
+2026-04-30 09:27:33,665 - INFO - User details: e210313, Perry, Mary A, Mary.Perry@aps.edu 
+2026-04-30 09:27:33,665 - INFO - Devices (1):
+2026-04-30 09:27:33,665 - INFO - Serial 6T3KMQ2, Asset Tag: 776266, Model: Latitude 7390 2-in-1
+2026-04-30 09:27:33,665 - INFO - 
+2026-04-30 09:27:33,665 - INFO - User details: e140694, Anderson, Charles, charles.anderson@aps.edu 
+2026-04-30 09:27:33,665 - INFO - Devices (1):
+2026-04-30 09:27:33,665 - INFO - Serial 5T1VVG3, Asset Tag: 899421, Model: Latitude 5320
+2026-04-30 09:27:33,665 - INFO - 
+2026-04-30 09:27:33,665 - INFO - User details: e225728, Sovern, Brianna A, Brianna.Sovern@aps.edu 
+2026-04-30 09:27:33,665 - INFO - Devices (1):
+2026-04-30 09:27:33,665 - INFO - Serial FCC6Q93, Asset Tag: 862260, Model: Latitude 5320
+2026-04-30 09:27:33,665 - INFO - 
+2026-04-30 09:27:33,665 - INFO - User details: school_tech, ,  
+2026-04-30 09:27:33,665 - INFO - Devices (1):
+2026-04-30 09:27:33,665 - INFO - Serial BZCWKY3, Asset Tag: 937649, Model: Latitude 5340
+2026-04-30 09:27:33,665 - INFO - 
+2026-04-30 09:27:33,665 - INFO - User details: e138634, Sumner, Shawna M, Shawna.Sumner@aps.edu 
+2026-04-30 09:27:33,665 - INFO - Devices (1):
+2026-04-30 09:27:33,665 - INFO - Serial 29CMLS3, Asset Tag: 920420, Model: Latitude 5340
+2026-04-30 09:27:33,665 - INFO - 
+2026-04-30 09:27:33,665 - INFO - User details: e134537, Baca, Elizabeth A, elizabeth.baca@aps.edu 
+2026-04-30 09:27:33,665 - INFO - Devices (1):
+2026-04-30 09:27:33,665 - INFO - Serial 2VKV8D3, Asset Tag: 862175, Model: Precision 5550
+2026-04-30 09:27:33,665 - INFO - 
+2026-04-30 09:27:33,665 - INFO - User details: Rebecca Keller, ,  
+2026-04-30 09:27:33,665 - INFO - Devices (1):
+2026-04-30 09:27:33,666 - INFO - Serial 2Z9PNZ3, Asset Tag: 934919, Model: OptiPlex AIO 7410 65W
+2026-04-30 09:27:33,666 - INFO - 
+2026-04-30 09:27:33,666 - INFO - User details: e112551, Paulls Neal, Ann C, paulls@aps.edu 
+2026-04-30 09:27:33,666 - INFO - Devices (1):
+2026-04-30 09:27:33,666 - INFO - Serial FBLJ103, Asset Tag: 838061, Model: Latitude 5310 2-in-1
+2026-04-30 09:27:33,666 - INFO - 
+2026-04-30 09:27:33,666 - INFO - User details: e219943, Torres, Daniel B, Daniel.Torres2@aps.edu 
+2026-04-30 09:27:33,666 - INFO - Devices (2):
+2026-04-30 09:27:33,666 - INFO - Serial 1V96FG3, Asset Tag: 880680, Model: Latitude 5320
+2026-04-30 09:27:33,666 - INFO - Serial 9MZJ1S2, Asset Tag: 792643, Model: OptiPlex 7460 AIO
+2026-04-30 09:27:33,666 - INFO - 
+2026-04-30 09:27:33,666 - INFO - User details: e134248, Blea, Carolyn J, munger_c@aps.edu 
+2026-04-30 09:27:33,666 - INFO - Devices (1):
+2026-04-30 09:27:33,666 - INFO - Serial 1N86FG3, Asset Tag: 880738, Model: Latitude 5320
+2026-04-30 09:27:33,666 - INFO - 
+2026-04-30 09:27:33,666 - INFO - User details: e131858, Irwin, Gabriela, irwin_g@aps.edu 
+2026-04-30 09:27:33,666 - INFO - Devices (1):
+2026-04-30 09:27:33,666 - INFO - Serial JDGWKY3, Asset Tag: 936661, Model: Latitude 5340
+2026-04-30 09:27:33,666 - INFO - 
+2026-04-30 09:27:33,666 - INFO - User details: e226766, Covington Stout, Tony, Maria.CovingtonStout@aps.edu 
+2026-04-30 09:27:33,666 - INFO - Devices (2):
+2026-04-30 09:27:33,666 - INFO - Serial 9N8F1S2, Asset Tag: 792418, Model: OptiPlex 7460 AIO
+2026-04-30 09:27:33,666 - INFO - Serial D8B6FG3, Asset Tag: 880503, Model: Latitude 5320
+2026-04-30 09:27:33,666 - INFO - 
+2026-04-30 09:27:33,666 - INFO - User details: e136053, Trujillo, Carlos E, trujillo_car@aps.edu 
+2026-04-30 09:27:33,666 - INFO - Devices (1):
+2026-04-30 09:27:33,666 - INFO - Serial 535RZ93, Asset Tag: 862105, Model: Latitude 5320
+2026-04-30 09:27:33,666 - INFO - 
+2026-04-30 09:27:33,666 - INFO - User details: e203911, Baca, Moses, Moses.Baca@aps.edu 
+2026-04-30 09:27:33,666 - INFO - Devices (1):
+2026-04-30 09:27:33,666 - INFO - Serial 14T3ZZ2, Asset Tag: 837493, Model: Latitude 3310
+2026-04-30 09:27:33,666 - INFO - 
+2026-04-30 09:27:33,666 - INFO - User details: e115429, Kornegay, Keith P, kornegay@aps.edu 
+2026-04-30 09:27:33,666 - INFO - Devices (1):
+2026-04-30 09:27:33,666 - INFO - Serial CWPDGW3, Asset Tag: 949886, Model: Latitude 7440
+2026-04-30 09:27:33,666 - INFO - 
+2026-04-30 09:27:33,666 - INFO - User details: e119004, Gomez, Denise C, gomez_den@aps.edu 
+2026-04-30 09:27:33,666 - INFO - Devices (1):
+2026-04-30 09:27:33,666 - INFO - Serial 68YNW93, Asset Tag: 862464, Model: Latitude 5320
+2026-04-30 09:27:33,666 - INFO - 
+2026-04-30 09:27:33,667 - INFO - User details: e109815, Abdur Rahman, Salih N, rahman@aps.edu 
+2026-04-30 09:27:33,667 - INFO - Devices (1):
+2026-04-30 09:27:33,667 - INFO - Serial 1DFXDW2, Asset Tag: 787489, Model: OptiPlex 7060
+2026-04-30 09:27:33,667 - INFO - 
+2026-04-30 09:27:33,667 - INFO - User details: e117592, Samora, Arthur C, samora@aps.edu 
+2026-04-30 09:27:33,667 - INFO - Devices (1):
+2026-04-30 09:27:33,667 - INFO - Serial 3J5VVG3, Asset Tag: 899881, Model: Latitude 5320
+2026-04-30 09:27:33,667 - INFO - 
+2026-04-30 09:27:33,667 - INFO - User details: e211630, Mortel, Gwynneth G, gwynneth.mortel@aps.edu 
+2026-04-30 09:27:33,667 - INFO - Devices (1):
+2026-04-30 09:27:33,667 - INFO - Serial H4TPRT3, Asset Tag: 940431, Model: Precision 3460
+2026-04-30 09:27:33,667 - INFO - 
+2026-04-30 09:27:33,667 - INFO - User details: e220266, Krivanek, Sandra R, Sandra.Cox@aps.edu 
+2026-04-30 09:27:33,667 - INFO - Devices (1):
+2026-04-30 09:27:33,667 - INFO - Serial 4V86FG3, Asset Tag: 880650, Model: Latitude 5320
+2026-04-30 09:27:33,667 - INFO - 
+2026-04-30 09:27:33,667 - INFO - User details: e123993, Schaller, Karl P, schaller@aps.edu 
+2026-04-30 09:27:33,667 - INFO - Devices (1):
+2026-04-30 09:27:33,667 - INFO - Serial 5KHWKY3, Asset Tag: 936835, Model: Latitude 5340
+2026-04-30 09:27:33,667 - INFO - 
+2026-04-30 09:27:33,667 - INFO - User details: e114885, Walker, Mark W, walker_m@aps.edu 
+2026-04-30 09:27:33,667 - INFO - Devices (1):
+2026-04-30 09:27:33,667 - INFO - Serial G5QBPW2, Asset Tag: 818724, Model: Latitude 3310
+2026-04-30 09:27:33,667 - INFO - 
+2026-04-30 09:27:33,667 - INFO - User details: e124358, Arguelles, Patrick G, arguelles@aps.edu 
+2026-04-30 09:27:33,667 - INFO - Devices (1):
+2026-04-30 09:27:33,667 - INFO - Serial HG8L203, Asset Tag: 838769, Model: Latitude 5310 2-in-1
+2026-04-30 09:27:33,667 - INFO - 
+2026-04-30 09:27:33,667 - INFO - User details: e140653, Ryan, Mark B, mark.ryan@aps.edu 
+2026-04-30 09:27:33,667 - INFO - Devices (1):
+2026-04-30 09:27:33,667 - INFO - Serial 84X5WG3, Asset Tag: 898505, Model: Latitude 5320
+2026-04-30 09:27:33,667 - INFO - 
+2026-04-30 09:27:33,667 - INFO - User details: e225550, Crilley, Patrick D, Patrick.Crilley@aps.edu 
+2026-04-30 09:27:33,668 - INFO - Devices (1):
+2026-04-30 09:27:33,668 - INFO - Serial G0GWKY3, Asset Tag: 936334, Model: Latitude 5340
+2026-04-30 09:27:33,668 - INFO - 
+2026-04-30 09:27:33,668 - INFO - User details: e128410, Mc Jimsey, Brenna M, brenna.mcjimsey@aps.edu 
+2026-04-30 09:27:33,668 - INFO - Devices (1):
+2026-04-30 09:27:33,668 - INFO - Serial 75JHRN3, Asset Tag: 845892, Model: OptiPlex 5490 AIO
+2026-04-30 09:27:33,668 - INFO - 
+2026-04-30 09:27:33,668 - INFO - User details: e203616, Catalano, Gary J, Gary.Catalano@aps.edu 
+2026-04-30 09:27:33,668 - INFO - Devices (1):
+2026-04-30 09:27:33,668 - INFO - Serial 9G0VVG3, Asset Tag: 898604, Model: Latitude 5320
+2026-04-30 09:27:33,668 - INFO - 
+2026-04-30 09:27:33,668 - INFO - User details: e134760, Barth, Daniel, barth_d@aps.edu 
+2026-04-30 09:27:33,668 - INFO - Devices (1):
+2026-04-30 09:27:33,668 - INFO - Serial 9Y96FG3, Asset Tag: 880544, Model: Latitude 5320
+2026-04-30 09:27:33,668 - INFO - 
+2026-04-30 09:27:33,668 - INFO - User details: school tech, ,  
+2026-04-30 09:27:33,668 - INFO - Devices (1):
+2026-04-30 09:27:33,668 - INFO - Serial B6NJJR2, Asset Tag: 793312, Model: Latitude 7390 2-in-1
+2026-04-30 09:27:33,668 - INFO - 
+2026-04-30 09:27:33,668 - INFO - User details: e218405, Dillon, Kelly M, Kelly.Dillon@aps.edu 
+2026-04-30 09:27:33,668 - INFO - Devices (1):
+2026-04-30 09:27:33,668 - INFO - Serial D896FG3, Asset Tag: 880751, Model: Latitude 5320
+2026-04-30 09:27:33,668 - INFO - 
+2026-04-30 09:27:33,668 - INFO - User details: e139126, Winklepleck, Michelle A, michelle.winklepleck@aps.edu 
+2026-04-30 09:27:33,669 - INFO - Devices (1):
+2026-04-30 09:27:33,669 - INFO - Serial F65RZ93, Asset Tag: 862127, Model: Latitude 5320
+2026-04-30 09:27:33,669 - INFO - 
+2026-04-30 09:27:33,669 - INFO - User details: e205878, White, Sarah R, Sarah.White1@aps.edu 
+2026-04-30 09:27:33,669 - INFO - Devices (1):
+2026-04-30 09:27:33,669 - INFO - Serial FRSYZ93, Asset Tag: 861244, Model: Latitude 5320
+2026-04-30 09:27:33,669 - INFO - 
+2026-04-30 09:27:33,669 - INFO - User details: e225648, Armijo, Caroline R, Caroline.Armijo@aps.edu 
+2026-04-30 09:27:33,669 - INFO - Devices (1):
+2026-04-30 09:27:33,669 - INFO - Serial G4C6Q93, Asset Tag: 862221, Model: Latitude 5320
+2026-04-30 09:27:33,669 - INFO - 
+2026-04-30 09:27:33,669 - INFO - User details: e201328, Galbraith, Lee A, Lee.Galbraith@aps.edu 
+2026-04-30 09:27:33,669 - INFO - Devices (1):
+2026-04-30 09:27:33,669 - INFO - Serial H0Y5WG3, Asset Tag: 899187, Model: Latitude 5320
+2026-04-30 09:27:33,669 - INFO - 
+2026-04-30 09:27:33,669 - INFO - User details: e116804, Crespin, Manuel D, crespin_m@aps.edu 
+2026-04-30 09:27:33,669 - INFO - Devices (1):
+2026-04-30 09:27:33,669 - INFO - Serial J35RZ93, Asset Tag: 862029, Model: Latitude 5320
+2026-04-30 09:27:33,669 - INFO - 
+2026-04-30 09:27:33,669 - INFO - User details: e123826, Burgos, Laura A, burgos@aps.edu 
+2026-04-30 09:27:33,670 - INFO - Devices (1):
+2026-04-30 09:27:33,670 - INFO - Serial JVTD4D3, Asset Tag: 861225, Model: Latitude 7420
+2026-04-30 09:27:33,670 - INFO - 
+2026-04-30 09:27:33,670 - INFO - User details: DEES, ,  
+2026-04-30 09:27:33,670 - INFO - Devices (1):
+2026-04-30 09:27:33,670 - INFO - Serial 4CS5GT3, Asset Tag: 905389, Model: OptiPlex 5400 AIO
+2026-04-30 09:27:33,670 - INFO - 
+2026-04-30 09:27:33,670 - INFO - Asking user for confirmation before sending emails.
+2026-04-30 09:27:33,670 - INFO - WARNING: Email will be sent to 137 users. Test mode? True
+2026-04-30 09:27:36,683 - INFO - User provided confirmation. Emails will be sent.
+2026-04-30 09:27:36,683 - INFO - Sending email to user Preachers, Alaina (Alaina.Preachers@aps.edu, e223778)...
+2026-04-30 09:27:36,957 - INFO - Response code: 200
+2026-04-30 09:27:36,957 - INFO - 
+2026-04-30 09:27:59,723 - INFO - Sending email to user Kappus, Matt D (Matthew.Kappus@aps.edu, e204920)...
+2026-04-30 09:27:59,945 - INFO - Response code: 200
+2026-04-30 09:27:59,946 - INFO - 
+2026-04-30 09:27:59,946 - INFO - Sending email to user Grant, Courtney L (grant_c@aps.edu, e123547)...
+2026-04-30 09:28:00,200 - INFO - Response code: 200
+2026-04-30 09:28:00,201 - INFO - 
+2026-04-30 09:28:00,201 - INFO - Sending email to user Ortiz, Valerie A (Valerie.Ortiz2@aps.edu, e217538)...
+2026-04-30 09:28:00,479 - INFO - Response code: 200
+2026-04-30 09:28:00,479 - INFO - 
+2026-04-30 09:28:00,479 - INFO - Sending email to user Linam, Xavior J (Xavior.Linam@aps.edu, e223816)...
+2026-04-30 09:28:00,769 - INFO - Response code: 200
+2026-04-30 09:28:00,769 - INFO - 
+2026-04-30 09:28:00,769 - INFO - Sending email to user Zamarripa, Angela C (Angela.Zamarripa@aps.edu, e206645)...
+2026-04-30 09:28:01,007 - INFO - Response code: 200
+2026-04-30 09:28:01,007 - INFO - 
+2026-04-30 09:28:01,007 - INFO - Sending email to user Meyer, Dawn M (Dawn.Meyer@aps.edu, e136407)...
+2026-04-30 09:28:01,248 - INFO - Response code: 200
+2026-04-30 09:28:01,248 - INFO - 
+2026-04-30 09:28:01,248 - INFO - Sending email to user Kwiatkowski, Stacey (Stacey.Kwiatkowski@aps.edu, e200823)...
+2026-04-30 09:28:01,514 - INFO - Response code: 200
+2026-04-30 09:28:01,514 - INFO - 
+2026-04-30 09:28:01,514 - INFO - Sending email to user Barreras, Liza R (barreras_l@aps.edu, e127465)...
+2026-04-30 09:28:01,745 - INFO - Response code: 200
+2026-04-30 09:28:01,746 - INFO - 
+2026-04-30 09:28:01,746 - INFO - Sending email to user Consola, Hong (Hong.Consola@aps.edu, e211006)...
+2026-04-30 09:28:01,972 - INFO - Response code: 200
+2026-04-30 09:28:01,972 - INFO - 
+2026-04-30 09:28:01,972 - INFO - Sending email to user Gonzales, Lindsey J (Lindsey.Gonzales@aps.edu, e125667)...
+2026-04-30 09:28:02,251 - INFO - Response code: 200
+2026-04-30 09:28:02,251 - INFO - 
+2026-04-30 09:28:02,251 - INFO - Sending email to user Truelock, Amanda S (Amanda.Truelock@aps.edu, e206720)...
+2026-04-30 09:28:02,505 - INFO - Response code: 200
+2026-04-30 09:28:02,505 - INFO - 
+2026-04-30 09:28:02,506 - INFO - Sending email to user Miramontes Yvon, Jayden E (Jayden.Miramontesyvon@aps.edu, e225673)...
+2026-04-30 09:28:02,765 - INFO - Response code: 200
+2026-04-30 09:28:02,765 - INFO - 
+2026-04-30 09:28:02,766 - INFO - Sending email to user Palacios Jauregui, Claudia (Claudia.Palacios-jaurequi@aps.edu, e016855)...
+2026-04-30 09:28:02,985 - INFO - Response code: 200
+2026-04-30 09:28:02,985 - INFO - 
+2026-04-30 09:28:02,985 - INFO - Sending email to user Arellano, Rosealba (Rosealba.Arellano@aps.edu, e206620)...
+2026-04-30 09:28:03,229 - INFO - Response code: 200
+2026-04-30 09:28:03,230 - INFO - 
+2026-04-30 09:28:03,230 - INFO - Sending email to user Rodriguez, James R (JAMES.RODRIGUEZ@aps.edu, e136660)...
+2026-04-30 09:28:03,478 - INFO - Response code: 200
+2026-04-30 09:28:03,478 - INFO - 
+2026-04-30 09:28:03,478 - INFO - Sending email to user Ruelas, Maira A (Maira.Ruelas@aps.edu, e200069)...
+2026-04-30 09:28:03,748 - INFO - Response code: 200
+2026-04-30 09:28:03,749 - INFO - 
+2026-04-30 09:28:03,749 - INFO - Sending email to user Perales, Patty M (Patricia.Perales@aps.edu, e219982)...
+2026-04-30 09:28:04,028 - INFO - Response code: 200
+2026-04-30 09:28:04,033 - INFO - 
+2026-04-30 09:28:04,033 - INFO - Sending email to user Benavidez, Claudia A (Claudia.Benavidez@aps.edu, e219128)...
+2026-04-30 09:28:04,318 - INFO - Response code: 200
+2026-04-30 09:28:04,318 - INFO - 
+2026-04-30 09:28:04,318 - INFO - Sending email to user Pandolfo, Diana D (pandolfo@aps.edu, e124344)...
+2026-04-30 09:28:04,581 - INFO - Response code: 200
+2026-04-30 09:28:04,581 - INFO - 
+2026-04-30 09:28:04,581 - INFO - Sending email to user Ruiz, Jenalyn R (Jenalyn.Ruiz@aps.edu, e220527)...
+2026-04-30 09:28:04,853 - INFO - Response code: 200
+2026-04-30 09:28:04,853 - INFO - 
+2026-04-30 09:28:04,853 - INFO - Sending email to user Frias De Vergara, Dulce M (Dulce.Friasdevergara@aps.edu, e223390)...
+2026-04-30 09:28:05,132 - INFO - Response code: 200
+2026-04-30 09:28:05,132 - INFO - 
+2026-04-30 09:28:05,132 - INFO - Sending email to user Aragon, Amalia M (Amalia.Aragon@aps.edu, e212193)...
+2026-04-30 09:28:05,381 - INFO - Response code: 200
+2026-04-30 09:28:05,382 - INFO - 
+2026-04-30 09:28:05,382 - INFO - Sending email to user Quintana, Sylvia C (Sylvia.Quintana@aps.edu, e206153)...
+2026-04-30 09:28:05,601 - INFO - Response code: 200
+2026-04-30 09:28:05,601 - INFO - 
+2026-04-30 09:28:05,602 - INFO - Sending email to user Barreras, Janice L (barreras_ja@aps.edu, e011661)...
+2026-04-30 09:28:05,849 - INFO - Response code: 200
+2026-04-30 09:28:05,850 - INFO - 
+2026-04-30 09:28:05,850 - INFO - Sending email to user Maitland, Tammy A (Tammy.Maitland@aps.edu, e222277)...
+2026-04-30 09:28:06,102 - INFO - Response code: 200
+2026-04-30 09:28:06,102 - INFO - 
+2026-04-30 09:28:06,102 - INFO - Sending email to user Padilla, Melissa A (MELISSA.PADILLA@aps.edu, e206629)...
+2026-04-30 09:28:06,370 - INFO - Response code: 200
+2026-04-30 09:28:06,370 - INFO - 
+2026-04-30 09:28:06,370 - INFO - Sending email to user Bloom, Susan M (Susan.Bloom@aps.edu, e225917)...
+2026-04-30 09:28:06,615 - INFO - Response code: 200
+2026-04-30 09:28:06,616 - INFO - 
+2026-04-30 09:28:06,616 - INFO - Sending email to user Gaytan Torres, Litzi (e508438@aps.edu, e508438)...
+2026-04-30 09:28:06,892 - INFO - Response code: 200
+2026-04-30 09:28:06,893 - INFO - 
+2026-04-30 09:28:06,893 - INFO - Sending email to user Palomo, Ashley (e503349@aps.edu, e503349)...
+2026-04-30 09:28:07,114 - INFO - Response code: 200
+2026-04-30 09:28:07,114 - INFO - 
+2026-04-30 09:28:07,114 - INFO - Sending email to user Leclair, Jennifer A (Jennifer.Leclair@aps.edu, e218531)...
+2026-04-30 09:28:07,360 - INFO - Response code: 200
+2026-04-30 09:28:07,360 - INFO - 
+2026-04-30 09:28:07,360 - INFO - Sending email to user Hunter, Heather L (Heather.Hunter@aps.edu, e133202)...
+2026-04-30 09:28:07,589 - INFO - Response code: 200
+2026-04-30 09:28:07,589 - INFO - 
+2026-04-30 09:28:07,589 - INFO - Sending email to user Costello, Kate M (Kate.Costello@aps.edu, e207711)...
+2026-04-30 09:28:07,849 - INFO - Response code: 200
+2026-04-30 09:28:07,849 - INFO - 
+2026-04-30 09:28:07,850 - INFO - Sending email to user Apodaca, Erica R (apodaca_e@aps.edu, e131184)...
+2026-04-30 09:28:08,120 - INFO - Response code: 200
+2026-04-30 09:28:08,120 - INFO - 
+2026-04-30 09:28:08,120 - INFO - Sending email to user Woo, Jeanette M (Jeanette.Woo@aps.edu, e222696)...
+2026-04-30 09:28:08,386 - INFO - Response code: 200
+2026-04-30 09:28:08,386 - INFO - 
+2026-04-30 09:28:08,387 - INFO - Sending email to user Silva, Juanita J (Juanita.Silva@aps.edu, e212319)...
+2026-04-30 09:28:08,612 - INFO - Response code: 200
+2026-04-30 09:28:08,613 - INFO - 
+2026-04-30 09:28:08,613 - INFO - Sending email to user Hand, Donnelle L (hand_d@aps.edu, e128604)...
+2026-04-30 09:28:08,867 - INFO - Response code: 200
+2026-04-30 09:28:08,867 - INFO - 
+2026-04-30 09:28:08,867 - INFO - Sending email to user Sweeney, Melissa A (SWEENEY_ME@aps.edu, e105619)...
+2026-04-30 09:28:09,118 - INFO - Response code: 200
+2026-04-30 09:28:09,118 - INFO - 
+2026-04-30 09:28:09,118 - INFO - Sending email to user Massey, Kaitlan R (Kaitlan.Massey@aps.edu, e221976)...
+2026-04-30 09:28:09,353 - INFO - Response code: 200
+2026-04-30 09:28:09,353 - INFO - 
+2026-04-30 09:28:09,353 - INFO - Sending email to user Zamora, Mario D (Mario.Zamora@aps.edu, e204831)...
+2026-04-30 09:28:09,594 - INFO - Response code: 200
+2026-04-30 09:28:09,594 - INFO - 
+2026-04-30 09:28:09,594 - INFO - Sending email to user Munoz Garcia, Alfredo (Alfredo.Munozgarcia@aps.edu, e220993)...
+2026-04-30 09:28:09,855 - INFO - Response code: 200
+2026-04-30 09:28:09,855 - INFO - 
+2026-04-30 09:28:09,855 - INFO - Sending email to user Yershevich, Galina (Galina.Yershevich@aps.edu, e222397)...
+2026-04-30 09:28:10,101 - INFO - Response code: 200
+2026-04-30 09:28:10,102 - INFO - 
+2026-04-30 09:28:10,102 - INFO - Sending email to user Ortiz Flores, Diona R (Diona.OrtizFlores@aps.edu, e218300)...
+2026-04-30 09:28:10,357 - INFO - Response code: 200
+2026-04-30 09:28:10,357 - INFO - 
+2026-04-30 09:28:10,357 - INFO - Sending email to user Marchiondo, Katelyn J (Katelyn.Marchiondo@aps.edu, e221170)...
+2026-04-30 09:28:10,598 - INFO - Response code: 200
+2026-04-30 09:28:10,599 - INFO - 
+2026-04-30 09:28:10,599 - INFO - Sending email to user Wade, Katherine A (wade_k@aps.edu, e137328)...
+2026-04-30 09:28:10,834 - INFO - Response code: 200
+2026-04-30 09:28:10,835 - INFO - 
+2026-04-30 09:28:10,836 - INFO - Sending email to user Ervin, Romalynn M (Romalynn.Ervin@aps.edu, e218677)...
+2026-04-30 09:28:11,123 - INFO - Response code: 200
+2026-04-30 09:28:11,123 - INFO - 
+2026-04-30 09:28:11,123 - INFO - Sending email to user Baldonado, Jade A (Jade.Baldonado@aps.edu, e227145)...
+2026-04-30 09:28:11,388 - INFO - Response code: 200
+2026-04-30 09:28:11,388 - INFO - 
+2026-04-30 09:28:11,388 - INFO - Sending email to user Flores, Mark (mark.flores@aps.edu, e141739)...
+2026-04-30 09:28:11,658 - INFO - Response code: 200
+2026-04-30 09:28:11,658 - INFO - 
+2026-04-30 09:28:11,658 - INFO - Sending email to user Vallejos, Julia G (Julia.Vallejos@aps.edu, e217296)...
+2026-04-30 09:28:11,909 - INFO - Response code: 200
+2026-04-30 09:28:11,910 - INFO - 
+2026-04-30 09:28:11,910 - INFO - Sending email to user Aguinaga, Dayani D (Dayani.Aguinaga@aps.edu, e223194)...
+2026-04-30 09:28:12,166 - INFO - Response code: 200
+2026-04-30 09:28:12,167 - INFO - 
+2026-04-30 09:28:12,167 - INFO - Sending email to user Parra, Kelliann N (Kelliann.Parra@aps.edu, e213323)...
+2026-04-30 09:28:12,438 - INFO - Response code: 200
+2026-04-30 09:28:12,439 - INFO - 
+2026-04-30 09:28:12,439 - INFO - Sending email to user Obrien, Amy A (Amy.Obrien@aps.edu, e216734)...
+2026-04-30 09:28:12,716 - INFO - Response code: 200
+2026-04-30 09:28:12,716 - INFO - 
+2026-04-30 09:28:12,716 - INFO - Sending email to user Angeles, Eden A (Eden.Angeles@aps.edu, e214274)...
+2026-04-30 09:28:12,984 - INFO - Response code: 200
+2026-04-30 09:28:12,985 - INFO - 
+2026-04-30 09:28:12,985 - INFO - Sending email to user Willson, Chelsea L (Chelsea.Willson@aps.edu, e222643)...
+2026-04-30 09:28:13,242 - INFO - Response code: 200
+2026-04-30 09:28:13,242 - INFO - 
+2026-04-30 09:28:13,242 - INFO - Sending email to user Saul, Maureen C (Maureen.Saul@aps.edu, e212682)...
+2026-04-30 09:28:13,542 - INFO - Response code: 200
+2026-04-30 09:28:13,543 - INFO - 
+2026-04-30 09:28:13,543 - INFO - Sending email to user Jobe, Callahan M (Callahan.Jobe@aps.edu, e225070)...
+2026-04-30 09:28:13,808 - INFO - Response code: 200
+2026-04-30 09:28:13,808 - INFO - 
+2026-04-30 09:28:13,808 - INFO - Sending email to user Hardin, Neysa R (Neysa.Hardin@aps.edu, e224960)...
+2026-04-30 09:28:14,042 - INFO - Response code: 200
+2026-04-30 09:28:14,042 - INFO - 
+2026-04-30 09:28:14,042 - INFO - Sending email to user Lopez, Daniel V (Daniel.Lopez@aps.edu, e208254)...
+2026-04-30 09:28:14,463 - INFO - Response code: 200
+2026-04-30 09:28:14,463 - INFO - 
+2026-04-30 09:28:14,463 - INFO - Sending email to user English, Alice S (Alice.English@aps.edu, e219991)...
+2026-04-30 09:28:14,740 - INFO - Response code: 200
+2026-04-30 09:28:14,741 - INFO - 
+2026-04-30 09:28:14,741 - INFO - Sending email to user Sierra, Catherine A (Catherine.Sierra@aps.edu, e077120)...
+2026-04-30 09:28:14,969 - INFO - Response code: 200
+2026-04-30 09:28:14,969 - INFO - 
+2026-04-30 09:28:14,970 - INFO - Sending email to user Winter, Brock T (Brock.Winter@aps.edu, e206098)...
+2026-04-30 09:28:15,197 - INFO - Response code: 200
+2026-04-30 09:28:15,197 - INFO - 
+2026-04-30 09:28:15,197 - INFO - Sending email to user Alarcon, MaryAnn L (Maryann.Alarcon@aps.edu, e223468)...
+2026-04-30 09:28:15,479 - INFO - Response code: 200
+2026-04-30 09:28:15,479 - INFO - 
+2026-04-30 09:28:15,479 - INFO - Sending email to user Coverdale, Victoria R (Victoria.Coverdale@aps.edu, e218415)...
+2026-04-30 09:28:15,734 - INFO - Response code: 200
+2026-04-30 09:28:15,734 - INFO - 
+2026-04-30 09:28:15,735 - INFO - Sending email to user Tafoya, Diane E (Diane.Tafoya@aps.edu, e140652)...
+2026-04-30 09:28:15,995 - INFO - Response code: 200
+2026-04-30 09:28:15,996 - INFO - 
+2026-04-30 09:28:15,996 - INFO - Sending email to user Lujan, Edward M (lujan_e@aps.edu, e131617)...
+2026-04-30 09:28:16,262 - INFO - Response code: 200
+2026-04-30 09:28:16,262 - INFO - 
+2026-04-30 09:28:16,262 - INFO - Sending email to user Brown Iv, Audie L (brown_au@aps.edu, e132740)...
+2026-04-30 09:28:16,506 - INFO - Response code: 200
+2026-04-30 09:28:16,506 - INFO - 
+2026-04-30 09:28:16,507 - INFO - Sending email to user Varelas, Monica (e502367@aps.edu, e502367)...
+2026-04-30 09:28:16,725 - INFO - Response code: 200
+2026-04-30 09:28:16,725 - INFO - 
+2026-04-30 09:28:16,725 - INFO - Sending email to user Sanchez, DionneNicole N (sanchez_di@aps.edu, e132814)...
+2026-04-30 09:28:16,986 - INFO - Response code: 200
+2026-04-30 09:28:16,986 - INFO - 
+2026-04-30 09:28:16,986 - INFO - Sending email to user Pelletier, Jounghee (Jounghee.Pelletier@aps.edu, e222286)...
+2026-04-30 09:28:17,259 - INFO - Response code: 200
+2026-04-30 09:28:17,259 - INFO - 
+2026-04-30 09:28:17,259 - INFO - Sending email to user Saiz, Linda M (saiz_linda@aps.edu, e115765)...
+2026-04-30 09:28:17,472 - INFO - Response code: 200
+2026-04-30 09:28:17,472 - INFO - 
+2026-04-30 09:28:17,472 - INFO - Sending email to user De La O, Elaine (Elaine.Delao@aps.edu, e204621)...
+2026-04-30 09:28:17,703 - INFO - Response code: 200
+2026-04-30 09:28:17,703 - INFO - 
+2026-04-30 09:28:17,703 - INFO - Sending email to user Martinez, Chancey (e505895@aps.edu, e505895)...
+2026-04-30 09:28:17,953 - INFO - Response code: 200
+2026-04-30 09:28:17,953 - INFO - 
+2026-04-30 09:28:17,953 - INFO - Sending email to user Duncan, Monica (Monica.Duncan@aps.edu, e225897)...
+2026-04-30 09:28:18,215 - INFO - Response code: 200
+2026-04-30 09:28:18,215 - INFO - 
+2026-04-30 09:28:18,215 - INFO - Sending email to user Esquibel, Barbara S (BARBARA.ESQUIBEL@aps.edu, e134478)...
+2026-04-30 09:28:18,440 - INFO - Response code: 200
+2026-04-30 09:28:18,440 - INFO - 
+2026-04-30 09:28:18,440 - INFO - Sending email to user Anguiano, Teresa (Teresa.Anguiano@aps.edu, e223934)...
+2026-04-30 09:28:18,681 - INFO - Response code: 200
+2026-04-30 09:28:18,681 - INFO - 
+2026-04-30 09:28:18,682 - INFO - Sending email to user Bochenek, Samuel L (Samuel.Bochenek@aps.edu, e224547)...
+2026-04-30 09:28:18,929 - INFO - Response code: 200
+2026-04-30 09:28:18,930 - INFO - 
+2026-04-30 09:28:18,930 - INFO - Sending email to user Gifford, Taylor S (Taylor.Gifford@aps.edu, e224579)...
+2026-04-30 09:28:19,191 - INFO - Response code: 200
+2026-04-30 09:28:19,191 - INFO - 
+2026-04-30 09:28:19,191 - INFO - Sending email to user Saavedra, Nancy A (Nancy.Saavedra@aps.edu, e225045)...
+2026-04-30 09:28:19,430 - INFO - Response code: 200
+2026-04-30 09:28:19,431 - INFO - 
+2026-04-30 09:28:19,431 - INFO - Sending email to user Sadeghian, Roya Z (Roya.Sadeghian@aps.edu, e139642)...
+2026-04-30 09:28:19,651 - INFO - Response code: 200
+2026-04-30 09:28:19,652 - INFO - 
+2026-04-30 09:28:19,652 - INFO - Sending email to user Anderson, Michael R (anderson_mi@aps.edu, e114185)...
+2026-04-30 09:28:19,895 - INFO - Response code: 200
+2026-04-30 09:28:19,895 - INFO - 
+2026-04-30 09:28:19,895 - INFO - Sending email to user Kor, Amy (e503961@aps.edu, e503961)...
+2026-04-30 09:28:20,180 - INFO - Response code: 200
+2026-04-30 09:28:20,180 - INFO - 
+2026-04-30 09:28:20,180 - INFO - Sending email to user Perez Gutierrez, Araceli (Araceli.PerezGutierrez@aps.edu, e214787)...
+2026-04-30 09:28:20,440 - INFO - Response code: 200
+2026-04-30 09:28:20,440 - INFO - 
+2026-04-30 09:28:20,440 - INFO - Sending email to user Benally, Carissa L (Carissa.Benally@aps.edu, e221707)...
+2026-04-30 09:28:20,676 - INFO - Response code: 200
+2026-04-30 09:28:20,676 - INFO - 
+2026-04-30 09:28:20,676 - INFO - Sending email to user Mauldin, Teri L (Teri.Mauldin@aps.edu, e214922)...
+2026-04-30 09:28:20,945 - INFO - Response code: 200
+2026-04-30 09:28:20,945 - INFO - 
+2026-04-30 09:28:20,945 - INFO - Sending email to user Berryman, Jennifer (jennifer.berryman@aps.edu, e138845)...
+2026-04-30 09:28:21,196 - INFO - Response code: 200
+2026-04-30 09:28:21,196 - INFO - 
+2026-04-30 09:28:21,196 - INFO - Sending email to user Pacheco Estrada, Brenda I (Brenda.Pachecoestrada@aps.edu, e223799)...
+2026-04-30 09:28:21,453 - INFO - Response code: 200
+2026-04-30 09:28:21,453 - INFO - 
+2026-04-30 09:28:21,453 - INFO - Sending email to user Maldonado, Diana M (Diana.Maldonado@aps.edu, e226120)...
+2026-04-30 09:28:21,697 - INFO - Response code: 200
+2026-04-30 09:28:21,697 - INFO - 
+2026-04-30 09:28:21,697 - INFO - Sending email to user New, Cynthia R (Cynthia.New@aps.edu, e131497)...
+2026-04-30 09:28:21,942 - INFO - Response code: 200
+2026-04-30 09:28:21,942 - INFO - 
+2026-04-30 09:28:21,942 - INFO - Sending email to user Obrien, Allison D (Allison.Obrien@aps.edu, e202195)...
+2026-04-30 09:28:22,193 - INFO - Response code: 200
+2026-04-30 09:28:22,194 - INFO - 
+2026-04-30 09:28:22,194 - INFO - Sending email to user Touloumis, Judith E (touloumis@aps.edu, e084112)...
+2026-04-30 09:28:22,470 - INFO - Response code: 200
+2026-04-30 09:28:22,470 - INFO - 
+2026-04-30 09:28:22,471 - INFO - Sending email to user Hagler, Penny S (Penny.Hagler@aps.edu, e211089)...
+2026-04-30 09:28:22,714 - INFO - Response code: 200
+2026-04-30 09:28:22,714 - INFO - 
+2026-04-30 09:28:22,714 - INFO - Sending email to user Holly, Danae S (Danae.Holly@aps.edu, e220135)...
+2026-04-30 09:28:22,953 - INFO - Response code: 200
+2026-04-30 09:28:22,953 - INFO - 
+2026-04-30 09:28:22,953 - INFO - Sending email to user  (, )...
+2026-04-30 09:28:23,210 - INFO - Response code: 200
+2026-04-30 09:28:23,210 - INFO - 
+2026-04-30 09:28:23,211 - INFO - Sending email to user Sedillo, Michaela J (Michaela.Sedillo@aps.edu, e226310)...
+2026-04-30 09:28:23,441 - INFO - Response code: 200
+2026-04-30 09:28:23,441 - INFO - 
+2026-04-30 09:28:23,442 - INFO - Sending email to user Christophersen, Megan L (Megan.Christophersen@aps.edu, e223201)...
+2026-04-30 09:28:23,699 - INFO - Response code: 200
+2026-04-30 09:28:23,699 - INFO - 
+2026-04-30 09:28:23,699 - INFO - Sending email to user Baca Aragon, Miriam (Miriam.Bacaaragon@aps.edu, e223384)...
+2026-04-30 09:28:23,960 - INFO - Response code: 200
+2026-04-30 09:28:23,960 - INFO - 
+2026-04-30 09:28:23,960 - INFO - Sending email to user Zuni, Nina (zuni_n@aps.edu, e115858)...
+2026-04-30 09:28:24,218 - INFO - Response code: 200
+2026-04-30 09:28:24,218 - INFO - 
+2026-04-30 09:28:24,218 - INFO - Sending email to user Fair, Roseanne (Roseanne.Ibarra@aps.edu, e040963)...
+2026-04-30 09:28:24,483 - INFO - Response code: 200
+2026-04-30 09:28:24,483 - INFO - 
+2026-04-30 09:28:24,483 - INFO - Sending email to user Pena, Amerida M (pena_a@aps.edu, e132667)...
+2026-04-30 09:28:24,701 - INFO - Response code: 200
+2026-04-30 09:28:24,702 - INFO - 
+2026-04-30 09:28:24,702 - INFO - Sending email to user Insausti, Jade E (Jade.Insausti@aps.edu, e222750)...
+2026-04-30 09:28:24,943 - INFO - Response code: 200
+2026-04-30 09:28:24,943 - INFO - 
+2026-04-30 09:28:24,943 - INFO - Sending email to user Perry, Mary A (Mary.Perry@aps.edu, e210313)...
+2026-04-30 09:28:25,186 - INFO - Response code: 200
+2026-04-30 09:28:25,186 - INFO - 
+2026-04-30 09:28:25,186 - INFO - Sending email to user Anderson, Charles (charles.anderson@aps.edu, e140694)...
+2026-04-30 09:28:25,412 - INFO - Response code: 200
+2026-04-30 09:28:25,412 - INFO - 
+2026-04-30 09:28:25,412 - INFO - Sending email to user Sovern, Brianna A (Brianna.Sovern@aps.edu, e225728)...
+2026-04-30 09:28:25,630 - INFO - Response code: 200
+2026-04-30 09:28:25,630 - INFO - 
+2026-04-30 09:28:25,630 - INFO - Sending email to user  (, school_tech)...
+2026-04-30 09:28:25,854 - INFO - Response code: 200
+2026-04-30 09:28:25,855 - INFO - 
+2026-04-30 09:28:25,855 - INFO - Sending email to user Sumner, Shawna M (Shawna.Sumner@aps.edu, e138634)...
+2026-04-30 09:28:26,072 - INFO - Response code: 200
+2026-04-30 09:28:26,072 - INFO - 
+2026-04-30 09:28:26,072 - INFO - Sending email to user Baca, Elizabeth A (elizabeth.baca@aps.edu, e134537)...
+2026-04-30 09:28:26,294 - INFO - Response code: 200
+2026-04-30 09:28:26,294 - INFO - 
+2026-04-30 09:28:26,294 - INFO - Sending email to user  (, Rebecca Keller)...
+2026-04-30 09:28:26,540 - INFO - Response code: 200
+2026-04-30 09:28:26,540 - INFO - 
+2026-04-30 09:28:26,540 - INFO - Sending email to user Paulls Neal, Ann C (paulls@aps.edu, e112551)...
+2026-04-30 09:28:26,792 - INFO - Response code: 200
+2026-04-30 09:28:26,792 - INFO - 
+2026-04-30 09:28:26,792 - INFO - Sending email to user Torres, Daniel B (Daniel.Torres2@aps.edu, e219943)...
+2026-04-30 09:28:27,054 - INFO - Response code: 200
+2026-04-30 09:28:27,054 - INFO - 
+2026-04-30 09:28:27,054 - INFO - Sending email to user Blea, Carolyn J (munger_c@aps.edu, e134248)...
+2026-04-30 09:28:27,298 - INFO - Response code: 200
+2026-04-30 09:28:27,299 - INFO - 
+2026-04-30 09:28:27,299 - INFO - Sending email to user Irwin, Gabriela (irwin_g@aps.edu, e131858)...
+2026-04-30 09:28:27,526 - INFO - Response code: 200
+2026-04-30 09:28:27,526 - INFO - 
+2026-04-30 09:28:27,526 - INFO - Sending email to user Covington Stout, Tony (Maria.CovingtonStout@aps.edu, e226766)...
+2026-04-30 09:28:27,747 - INFO - Response code: 200
+2026-04-30 09:28:27,748 - INFO - 
+2026-04-30 09:28:27,748 - INFO - Sending email to user Trujillo, Carlos E (trujillo_car@aps.edu, e136053)...
+2026-04-30 09:28:27,995 - INFO - Response code: 200
+2026-04-30 09:28:27,996 - INFO - 
+2026-04-30 09:28:27,996 - INFO - Sending email to user Baca, Moses (Moses.Baca@aps.edu, e203911)...
+2026-04-30 09:28:28,277 - INFO - Response code: 200
+2026-04-30 09:28:28,277 - INFO - 
+2026-04-30 09:28:28,277 - INFO - Sending email to user Kornegay, Keith P (kornegay@aps.edu, e115429)...
+2026-04-30 09:28:28,502 - INFO - Response code: 200
+2026-04-30 09:28:28,502 - INFO - 
+2026-04-30 09:28:28,502 - INFO - Sending email to user Gomez, Denise C (gomez_den@aps.edu, e119004)...
+2026-04-30 09:28:28,767 - INFO - Response code: 200
+2026-04-30 09:28:28,767 - INFO - 
+2026-04-30 09:28:28,767 - INFO - Sending email to user Abdur Rahman, Salih N (rahman@aps.edu, e109815)...
+2026-04-30 09:28:29,036 - INFO - Response code: 200
+2026-04-30 09:28:29,036 - INFO - 
+2026-04-30 09:28:29,036 - INFO - Sending email to user Samora, Arthur C (samora@aps.edu, e117592)...
+2026-04-30 09:28:29,300 - INFO - Response code: 200
+2026-04-30 09:28:29,300 - INFO - 
+2026-04-30 09:28:29,301 - INFO - Sending email to user Mortel, Gwynneth G (gwynneth.mortel@aps.edu, e211630)...
+2026-04-30 09:28:29,543 - INFO - Response code: 200
+2026-04-30 09:28:29,543 - INFO - 
+2026-04-30 09:28:29,543 - INFO - Sending email to user Krivanek, Sandra R (Sandra.Cox@aps.edu, e220266)...
+2026-04-30 09:28:29,771 - INFO - Response code: 200
+2026-04-30 09:28:29,771 - INFO - 
+2026-04-30 09:28:29,771 - INFO - Sending email to user Schaller, Karl P (schaller@aps.edu, e123993)...
+2026-04-30 09:28:29,986 - INFO - Response code: 200
+2026-04-30 09:28:29,986 - INFO - 
+2026-04-30 09:28:29,986 - INFO - Sending email to user Walker, Mark W (walker_m@aps.edu, e114885)...
+2026-04-30 09:28:30,267 - INFO - Response code: 200
+2026-04-30 09:28:30,267 - INFO - 
+2026-04-30 09:28:30,268 - INFO - Sending email to user Arguelles, Patrick G (arguelles@aps.edu, e124358)...
+2026-04-30 09:28:30,555 - INFO - Response code: 200
+2026-04-30 09:28:30,556 - INFO - 
+2026-04-30 09:28:30,556 - INFO - Sending email to user Ryan, Mark B (mark.ryan@aps.edu, e140653)...
+2026-04-30 09:28:30,805 - INFO - Response code: 200
+2026-04-30 09:28:30,806 - INFO - 
+2026-04-30 09:28:30,806 - INFO - Sending email to user Crilley, Patrick D (Patrick.Crilley@aps.edu, e225550)...
+2026-04-30 09:28:31,069 - INFO - Response code: 200
+2026-04-30 09:28:31,069 - INFO - 
+2026-04-30 09:28:31,070 - INFO - Sending email to user Mc Jimsey, Brenna M (brenna.mcjimsey@aps.edu, e128410)...
+2026-04-30 09:28:31,323 - INFO - Response code: 200
+2026-04-30 09:28:31,323 - INFO - 
+2026-04-30 09:28:31,324 - INFO - Sending email to user Catalano, Gary J (Gary.Catalano@aps.edu, e203616)...
+2026-04-30 09:28:31,559 - INFO - Response code: 200
+2026-04-30 09:28:31,559 - INFO - 
+2026-04-30 09:28:31,559 - INFO - Sending email to user Barth, Daniel (barth_d@aps.edu, e134760)...
+2026-04-30 09:28:31,832 - INFO - Response code: 200
+2026-04-30 09:28:31,833 - INFO - 
+2026-04-30 09:28:31,833 - INFO - Sending email to user  (, school tech)...
+2026-04-30 09:28:32,070 - INFO - Response code: 200
+2026-04-30 09:28:32,070 - INFO - 
+2026-04-30 09:28:32,070 - INFO - Sending email to user Dillon, Kelly M (Kelly.Dillon@aps.edu, e218405)...
+2026-04-30 09:28:32,327 - INFO - Response code: 200
+2026-04-30 09:28:32,327 - INFO - 
+2026-04-30 09:28:32,327 - INFO - Sending email to user Winklepleck, Michelle A (michelle.winklepleck@aps.edu, e139126)...
+2026-04-30 09:28:32,554 - INFO - Response code: 200
+2026-04-30 09:28:32,554 - INFO - 
+2026-04-30 09:28:32,554 - INFO - Sending email to user White, Sarah R (Sarah.White1@aps.edu, e205878)...
+2026-04-30 09:28:32,810 - INFO - Response code: 200
+2026-04-30 09:28:32,810 - INFO - 
+2026-04-30 09:28:32,811 - INFO - Sending email to user Armijo, Caroline R (Caroline.Armijo@aps.edu, e225648)...
+2026-04-30 09:28:33,036 - INFO - Response code: 200
+2026-04-30 09:28:33,036 - INFO - 
+2026-04-30 09:28:33,036 - INFO - Sending email to user Galbraith, Lee A (Lee.Galbraith@aps.edu, e201328)...
+2026-04-30 09:28:33,294 - INFO - Response code: 200
+2026-04-30 09:28:33,294 - INFO - 
+2026-04-30 09:28:33,294 - INFO - Sending email to user Crespin, Manuel D (crespin_m@aps.edu, e116804)...
+2026-04-30 09:28:33,510 - INFO - Response code: 200
+2026-04-30 09:28:33,510 - INFO - 
+2026-04-30 09:28:33,510 - INFO - Sending email to user Burgos, Laura A (burgos@aps.edu, e123826)...
+2026-04-30 09:28:33,719 - INFO - Response code: 200
+2026-04-30 09:28:33,719 - INFO - 
+2026-04-30 09:28:33,719 - INFO - Sending email to user  (, DEES)...
+2026-04-30 09:28:33,981 - INFO - Response code: 200
+2026-04-30 09:28:33,981 - INFO - 

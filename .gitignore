@@ -1,0 +1,5 @@
+# Ignore config.json
+**/config.json
+
+# Ignore .DS_Store
+**/.DS_Store
